@@ -2,8 +2,8 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import "../styles/homepage.css";
 
-import moto from "../images/cars/r1.jpg";
-import hilux from "../images/cars/hilux.jpeg";
+import moto from "../images/cars/r1.webp";
+import hilux from "../images/cars/hilux.webp";
 import supra from "../images/cars/supra.webp";
 
 const CarsSelection = () => {

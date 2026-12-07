@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import "../styles/homepage.css";
-import frente from "../images/frente.jpg";
+import frente from "../images/frente.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
 const AccesoriosCard = () => {

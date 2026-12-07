@@ -1,5 +1,5 @@
 import "../styles/MichelinCard.css";
-import motoImage from "../images/cars/r1.jpg";
+import motoImage from "../images/cars/r1.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
 const MichelinCardMoto = () => {

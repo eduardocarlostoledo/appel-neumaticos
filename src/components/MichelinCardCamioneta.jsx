@@ -1,5 +1,5 @@
 import "../styles/MichelinCard.css";
-import camionetaImage from "../images/cars/hilux.jpeg";
+import camionetaImage from "../images/cars/hilux.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
 const MichelinCardCamioneta = () => {

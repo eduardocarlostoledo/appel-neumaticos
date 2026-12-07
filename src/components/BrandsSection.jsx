@@ -2,13 +2,13 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import "../styles/homepage.css";
 
-import bridgestoneLogo from "../images/logos/bridgestone.jpg";
+import bridgestoneLogo from "../images/logos/bridgestone.webp";
 import dunlopLogo from "../images/logos/dunlop.png";
-import firestoneLogo from "../images/logos/firestone.png";
-import durableLogo from "../images/logos/durable.png";
+import firestoneLogo from "../images/logos/firestone.webp";
+import durableLogo from "../images/logos/durable.webp";
 import michelinLogo from "../images/logos/michelin.png";
-import pirelliLogo from "../images/logos/pirelli.png";
-import xbriLogo from "../images/logos/xbri.png";
+import pirelliLogo from "../images/logos/pirelli.webp";
+import xbriLogo from "../images/logos/xbri.webp";
 
 const BrandsSection = () => {
   const brands = [

@@ -1,4 +1,4 @@
-import horarioImg from "../images/horario.png";
+import horarioImg from "../images/horario.webp";
 import "../styles/HorarioLocal.css";
 import { buildWhatsAppUrl, appelInquiryMessage } from "../utils/whatsapp.js";
 

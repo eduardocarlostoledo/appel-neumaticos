@@ -1,5 +1,5 @@
 import "../styles/Hero.css";
-import storefront from "../images/frente.jpg";
+import storefront from "../images/frente.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
 const TRUST = [

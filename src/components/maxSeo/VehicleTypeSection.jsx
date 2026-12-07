@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import autoImage from "../../images/cars/supra.webp";
-import motoImage from "../../images/cars/r1.jpg";
-import pickupImage from "../../images/cars/hilux.jpeg";
+import motoImage from "../../images/cars/r1.webp";
+import pickupImage from "../../images/cars/hilux.webp";
 
 export const VehicleTypeSection = () => {
   const vehicleTypes = [

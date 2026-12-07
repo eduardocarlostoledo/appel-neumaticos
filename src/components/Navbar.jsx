@@ -1,7 +1,7 @@
 import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 import "../../src/styles/Navbar.css";
-import logo from "../images/logo.png";
+import logo from "../images/logo.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
 const LINKS = [
