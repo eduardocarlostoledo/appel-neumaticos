@@ -9,6 +9,8 @@ export const STATIC_ROUTES = [
   "/motos/cubiertas",
   "/camioneta-pickup/cubiertas",
   "/servicios/balanceo",
+  "/servicios/alineacion",
+  "/gomeria-encarnacion",
   "/marcas-appel-neumaticos-showroom",
   "/marcas/michelin",
   "/marcas/pirelli",

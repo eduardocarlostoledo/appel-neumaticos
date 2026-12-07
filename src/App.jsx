@@ -27,6 +27,9 @@ import Contact from "./components/Contact.jsx";
 import SeoSections from "./components/SeoSections";
 import ProductDetail from "./components/ProductDetail.jsx";
 import Balanceo from "./components/Balanceo.jsx";
+import Alineacion from "./components/Alineacion.jsx";
+import Gomeria from "./components/Gomeria.jsx";
+import WhatsAppFloat from "./components/WhatsAppFloat.jsx";
 import MarcasCubiertas from "./components/MarcasCubiertas.jsx";
 import Sucursales from "./components/Sucursales.jsx";
 import PrivacyPolicy from "./components/PrivacyPolicy.jsx";
@@ -102,6 +105,8 @@ const App = () => {
 
           {/* Servicios */}
           <Route path="/servicios/balanceo" element={<Balanceo />} />
+          <Route path="/servicios/alineacion" element={<Alineacion />} />
+          <Route path="/gomeria-encarnacion" element={<Gomeria />} />
 
           {/* Marcas */}
           <Route
@@ -144,6 +149,7 @@ const App = () => {
       </main>
       <SeoSections />
       <Footer />
+      <WhatsAppFloat />
       <Canonical />
     </>
   );

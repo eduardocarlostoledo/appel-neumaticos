@@ -42,6 +42,8 @@ const Footer = () => {
               Michelin vs Pirelli
             </Link>
             <Link to="/servicios/balanceo">Balanceo</Link>
+            <Link to="/servicios/alineacion">Alineación</Link>
+            <Link to="/gomeria-encarnacion">Gomería en Encarnación</Link>
           </div>
 
           <div className="footer-column">

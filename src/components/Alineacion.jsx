@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet";
 import RouteLanding from "./RouteLanding.jsx";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
-const Alineación = () => {
+const Alineacion = () => {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, []);
@@ -43,4 +43,4 @@ const Alineación = () => {
   );
 };
 
-export default Alineación;
+export default Alineacion;
