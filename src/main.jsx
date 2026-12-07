@@ -4,6 +4,7 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import "../src/styles/index.css";
 import { initAnalytics } from "./analytics.js";
+import { initReveal } from "./reveal.js";
 
 const container = document.getElementById("root");
 const app = (
@@ -15,6 +16,7 @@ const app = (
 );
 
 initAnalytics();
+initReveal();
 
 // Prerendered pages ship markup inside #root: hydrate it. Otherwise (dev, 404) render.
 if (container.firstElementChild) {

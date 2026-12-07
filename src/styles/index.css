@@ -54,3 +54,13 @@ select {
 button {
   border: 0;
 }
+
+/* Scroll reveal (see src/reveal.js). Hidden only once JS has opted in. */
+.js-reveal [data-reveal] {
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.js-reveal [data-reveal]:not([data-revealed]) {
+  opacity: 0;
+  transform: translateY(16px);
+}

@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import Reveal from "./Reveal.jsx";
 import "../styles/homepage.css";
 
 const RouteLanding = ({
@@ -14,12 +14,8 @@ const RouteLanding = ({
 }) => {
   return (
     <section className="hp-section">
-      <motion.div
+      <Reveal
         className="hp-shell"
-        initial={{ opacity: 0, y: 14 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease: "easeOut" }}
-        viewport={{ once: true }}
       >
         <div className="hp-inner">
           <div className="hp-grid split">
@@ -105,7 +101,7 @@ const RouteLanding = ({
             </div>
           ) : null}
         </div>
-      </motion.div>
+      </Reveal>
     </section>
   );
 };
