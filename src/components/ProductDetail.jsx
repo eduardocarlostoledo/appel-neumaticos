@@ -58,8 +58,11 @@ const ProductDetail = () => {
   return (
     <>
       <Helmet>
-        <title>{`${product.brand} ${product.model} | Appel Neumáticos`}</title>
-        <meta name="description" content={product.benefit} />
+        <title>{`Cubierta ${product.brand} ${product.model} en Encarnación | Appel`}</title>
+        <meta
+          name="description"
+          content={`${product.benefit} Consultá precio y stock de la ${product.brand} ${product.model} por WhatsApp. Encarnación, a 300 m de la aduana con Posadas.`}
+        />
       </Helmet>
 
       <RouteLanding

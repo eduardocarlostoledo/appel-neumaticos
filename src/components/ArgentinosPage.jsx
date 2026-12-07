@@ -6,10 +6,10 @@ import { buildWhatsAppUrl, appelInquiryMessage } from "../utils/whatsapp.js";
 const ArgentinosPage = () => (
   <>
     <Helmet>
-      <title>Neumáticos para argentinos en Encarnación, Paraguay | Appel Neumáticos</title>
+      <title>Neumáticos para argentinos en Encarnación, Paraguay | Appel</title>
       <meta
         name="description"
-        content="Comprá neumáticos Michelin, Pirelli y Bridgestone en Paraguay desde Argentina. Appel Neumáticos Showroom está a 300m de la aduana de Encarnación, frente a Posadas, Misiones. Consultá por WhatsApp antes de cruzar."
+        content="Cubiertas Michelin, Pirelli y Bridgestone a 300 m de la aduana de Encarnación, frente a Posadas. Consultá precio y stock por WhatsApp antes de cruzar."
       />
       <meta
         name="keywords"
