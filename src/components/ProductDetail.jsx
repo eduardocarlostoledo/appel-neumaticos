@@ -23,15 +23,15 @@ const ProductDetail = () => {
       <RouteLanding
         badge="Producto no encontrado"
         title="No encontramos la cubierta"
-        description="Podes volver al catalogo o consultar por WhatsApp."
+        description="Podés volver al catálogo o consultar por WhatsApp."
         ctaPrimary={{
-          label: "Pedir mas informacion",
-          href: buildWhatsAppUrl(appelInquiryMessage("catalogo de productos")),
+          label: "Pedir más información",
+          href: buildWhatsAppUrl(appelInquiryMessage("catálogo de productos")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Volver al catalogo",
+          label: "Volver al catálogo",
           href: "/#productos",
         }}
       />
@@ -48,7 +48,7 @@ const ProductDetail = () => {
       title: `${item.brand} ${item.model}`,
       copy: item.benefit,
       cta: {
-        label: "Pedir mas informacion",
+        label: "Pedir más información",
         href: buildWhatsAppUrl(appelInquiryMessage(`${item.brand} ${item.model}`)),
         target: "_blank",
         rel: "noopener noreferrer",
@@ -73,13 +73,13 @@ const ProductDetail = () => {
           { value: product.specifications?.uso || "Uso", label: "aplicacion" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
+          label: "Pedir más información",
           href: buildWhatsAppUrl(appelInquiryMessage(`${product.brand} ${product.model}`)),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Volver al catalogo",
+          label: "Volver al catálogo",
           href: "/#productos",
         }}
         showcase={related}
@@ -100,7 +100,7 @@ const ProductDetail = () => {
         </div>
         <div style={{ marginTop: "1rem" }}>
           <Link to="/#productos" className="hp-btn hp-btn-secondary">
-            Ver mas productos
+            Ver más productos
           </Link>
         </div>
       </RouteLanding>

@@ -34,10 +34,10 @@ const BrandsSection = () => {
           <div className="hp-grid">
             <div>
               <span className="hp-badge">Marcas disponibles</span>
-              <h2 className="hp-title">Marcas lideres y alternativas reales</h2>
+              <h2 className="hp-title">Marcas líderes y alternativas reales</h2>
               <p className="hp-text">
                 Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR,
-                Brinalli y mas. Consultanos por disponibilidad y medidas.
+                Brinalli y más. Consultanos por disponibilidad y medidas.
               </p>
             </div>
 

@@ -14,7 +14,6 @@ import Location from "./components/Location";
 import BrandsSection from "./components/BrandsSection";
 import VehiculosCards from "./components/Vehiculoscards";
 import AboutUs from "./components/AboutUs";
-import AccesoriosCard from "./components/AccesoriosCard.jsx";
 import FAQ from "./components/FAQ.jsx";
 import HorarioLocal from "./components/HorarioLocal.jsx";
 
@@ -67,7 +66,6 @@ const HomePage = () => (
       />
     </Helmet>
     <Hero />
-    <AccesoriosCard />
     
     <HorarioLocal />
     <HeroCTA />

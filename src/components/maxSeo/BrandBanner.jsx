@@ -8,10 +8,10 @@ export const BrandBanner = () => (
     itemType="https://schema.org/AutoPartsStore"
   >
     <div className="seo-header">
-      <span className="seo-kicker">SEO local Encarnacion</span>
-      <h1 className="seo-title" itemProp="name">
+      <span className="seo-kicker">Showroom en Encarnación</span>
+      <h2 className="seo-title" itemProp="name">
         Appel Neumáticos Showroom
-      </h1>
+      </h2>
       <p className="seo-copy" itemProp="description">
         Neumáticos para auto, moto y camioneta. Especialistas en motos de alto
         rendimiento, alta cilindrada y enduro. Consultas por WhatsApp desde Paraguay
@@ -34,7 +34,7 @@ export const BrandBanner = () => (
         Ver cubiertas para motos
       </Link>
       <a
-        href={buildWhatsAppUrl(appelInquiryMessage("cubiertas y mas informacion"))}
+        href={buildWhatsAppUrl(appelInquiryMessage("cubiertas y más información"))}
         className="seo-link seo-link-primary"
         target="_blank"
         rel="noopener noreferrer"
@@ -45,7 +45,7 @@ export const BrandBanner = () => (
 
     <div hidden itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
       <span itemProp="streetAddress">Rotonda Ruta Internacional - 300 m de la aduana internacional</span>
-      <span itemProp="addressLocality">Encarnacion</span>
+      <span itemProp="addressLocality">Encarnación</span>
       <span itemProp="addressRegion">Itapua</span>
       <span itemProp="addressCountry">Paraguay</span>
     </div>

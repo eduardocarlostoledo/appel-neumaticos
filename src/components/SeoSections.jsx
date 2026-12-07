@@ -7,7 +7,7 @@ import "../styles/SeoSections.css";
 
 const SeoSections = () => {
   return (
-    <section className="seo-sections" aria-label="Secciones SEO y de consulta local">
+    <section className="seo-sections" aria-label="Información y consultas">
       <BrandBanner />
       <VehicleTypeSection />
       <BrandShowcase />

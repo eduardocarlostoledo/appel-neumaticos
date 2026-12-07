@@ -11,17 +11,17 @@ const AboutUsPage = () => {
   return (
     <>
       <Helmet>
-        <title>Quienes Somos | Appel Neumáticos Showroom</title>
+        <title>Quiénes Somos | Appel Neumáticos Showroom</title>
         <meta
           name="description"
-          content="Appel Neumáticos Showroom en Encarnacion, Paraguay. Mas de 20.000 Neumáticos vendidos, 15 años de experiencia y cobertura nacional e internacional."
+          content="Appel Neumáticos Showroom en Encarnación, Paraguay. Más de 20.000 Neumáticos vendidos, 15 años de experiencia y cobertura nacional e internacional."
         />
       </Helmet>
 
       <RouteLanding
-        badge="Quienes somos"
-        title="Appel Neumáticos Showroom en el circuito comercial de Encarnacion"
-        description="Somos lideres en venta y distribucion de Neumáticos de alta calidad. Trabajamos con una gran variedad de marcas y un enfoque fuerte en motos de alto rendimiento, alta cilindrada y enduro. El cierre de ventas se hace por WhatsApp."
+        badge="Quiénes somos"
+        title="Appel Neumáticos Showroom en el circuito comercial de Encarnación"
+        description="Somos líderes en venta y distribución de Neumáticos de alta calidad. Trabajamos con una gran variedad de marcas y un enfoque fuerte en motos de alto rendimiento, alta cilindrada y enduro. El cierre de ventas se hace por WhatsApp."
         points={[
           "Rotonda ruta internacional",
           "Paraguay y Argentina",
@@ -33,13 +33,13 @@ const AboutUsPage = () => {
           { value: "Cobertura", label: "nacional e internacional" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
-          href: buildWhatsAppUrl(appelInquiryMessage("quienes somos")),
+          label: "Pedir más información",
+          href: buildWhatsAppUrl(appelInquiryMessage("quiénes somos")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Ver ubicacion",
+          label: "Ver ubicación",
           href: "/#sucursales",
         }}
       />

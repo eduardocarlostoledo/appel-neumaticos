@@ -20,7 +20,7 @@ const CamionetaCubiertas = () => {
       title: `${item.brand} ${item.model}`,
       copy: item.benefit,
       cta: {
-        label: "Pedir mas informacion",
+        label: "Pedir más información",
         href: buildWhatsAppUrl(appelInquiryMessage(`${item.brand} ${item.model}`)),
         target: "_blank",
         rel: "noopener noreferrer",
@@ -46,13 +46,13 @@ const CamionetaCubiertas = () => {
           { value: "Stock", label: "confirmado" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
+          label: "Pedir más información",
           href: buildWhatsAppUrl(appelInquiryMessage("cubiertas para camionetas y pickup")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Ver catalogo",
+          label: "Ver catálogo",
           href: "/#productos",
         }}
         showcase={showcase}

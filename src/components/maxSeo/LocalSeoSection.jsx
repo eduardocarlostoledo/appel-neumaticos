@@ -3,10 +3,10 @@ import { appelInquiryMessage, buildWhatsAppUrl } from "../../utils/whatsapp.js";
 export const LocalSeoSection = () => (
   <section className="seo-panel seo-panel-inner" itemScope itemType="https://schema.org/AutoPartsStore">
     <div className="seo-header">
-      <span className="seo-kicker">Encarnacion, Paraguay</span>
-      <h2 className="seo-title">Cubiertas con stock y asesoramiento rapido</h2>
+      <span className="seo-kicker">Encarnación, Paraguay</span>
+      <h2 className="seo-title">Cubiertas con stock y asesoramiento rápido</h2>
       <p className="seo-copy" itemProp="description">
-        Escribi al WhatsApp y te pasamos opciones reales para auto, moto y camioneta.
+        Escribí al WhatsApp y te pasamos opciones reales para auto, moto y camioneta.
         Estamos en la rotonda de la ruta internacional, a 300 m de la aduana.
       </p>
     </div>
@@ -15,7 +15,7 @@ export const LocalSeoSection = () => (
       <div className="seo-map">
         <div className="seo-map-box">
           <p>
-            Abrinos en Google Maps y llegas directo al showroom. Si sos de Paraguay
+            Abrinos en Google Maps y llegás directo al showroom. Si sos de Paraguay
             o Argentina, consultanos por stock antes de venir.
           </p>
           <div className="seo-map-cta">
@@ -29,7 +29,7 @@ export const LocalSeoSection = () => (
             </a>
             <a
               className="seo-link seo-link-secondary"
-              href={buildWhatsAppUrl(appelInquiryMessage("ubicacion y disponibilidad"))}
+              href={buildWhatsAppUrl(appelInquiryMessage("ubicación y disponibilidad"))}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -41,20 +41,20 @@ export const LocalSeoSection = () => (
 
       <div className="seo-cta-grid">
         <article className="seo-mini-card">
-          <strong>Encarnacion, Itapua</strong>
+          <strong>Encarnación, Itapua</strong>
           <p>Rotonda ruta internacional, 300 m de la aduana.</p>
         </article>
         <article className="seo-mini-card">
-          <strong>Atencion inmediata</strong>
+          <strong>Atención inmediata</strong>
           <p>Respondemos por WhatsApp con stock y medidas.</p>
         </article>
         <article className="seo-mini-card">
           <strong>Auto, moto y camioneta</strong>
-          <p>Opciones para todo tipo de vehiculo y uso.</p>
+          <p>Opciones para todo tipo de vehículo y uso.</p>
         </article>
         <article className="seo-mini-card">
           <strong>Paraguay y Argentina</strong>
-          <p>Enviamos a Posadas Misiones y Argentina.</p>
+          <p>Enviamos a Posadas, Misiones y Argentina.</p>
         </article>
       </div>
     </div>
@@ -62,7 +62,7 @@ export const LocalSeoSection = () => (
     <div hidden>
       <div itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
         <span itemProp="streetAddress">Rotonda Ruta Internacional - 300 m de la aduana internacional</span>
-        <span itemProp="addressLocality">Encarnacion</span>
+        <span itemProp="addressLocality">Encarnación</span>
         <span itemProp="addressRegion">Itapua</span>
         <span itemProp="addressCountry">Paraguay</span>
       </div>

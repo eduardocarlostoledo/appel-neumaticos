@@ -50,11 +50,11 @@ export const BrandShowcase = () => {
       <div className="seo-header">
         <span className="seo-kicker">Marcas destacadas</span>
         <h2 className="seo-title" itemProp="name">
-          Marcas lideres y variedad real
+          Marcas líderes y variedad real
         </h2>
         <p className="seo-copy">
           Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR,
-          Brinalli y mas. Consulta disponibilidad por WhatsApp.
+          Brinalli y más. Consulta disponibilidad por WhatsApp.
         </p>
       </div>
 

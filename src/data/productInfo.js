@@ -188,7 +188,7 @@ Construcción: Diagonal, tanto delantera como trasera.
 Uso: Sin cámara o con cámara (según la versión). 
 
 Recomendaciones:
-Son una excelente opción para quienes buscan una cubierta confiable y con buen rendimiento en sus trayectos diarios en ciudad y ruta`,
+Son una excelente opción para quiénes buscan una cubierta confiable y con buen rendimiento en sus trayectos diarios en ciudad y ruta`,
     specifications: {
       medida: "90/90-18",
       tipo: "Diagonal",

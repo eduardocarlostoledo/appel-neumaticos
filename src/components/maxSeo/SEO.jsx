@@ -2,9 +2,9 @@ import "../../styles/SEO.css";
 import { Helmet } from "react-helmet";
 
 const SEO = ({
-  title = "Appel Neumáticos Showroom | Encarnacion, Paraguay",
-  description = "Cubiertas para auto, moto y camioneta en Encarnacion. Consulta directa por WhatsApp desde la web.",
-  keywords = "Neumáticos, cubiertas, encarnacion, paraguay, whatsapp",
+  title = "Appel Neumáticos Showroom | Encarnación, Paraguay",
+  description = "Cubiertas para auto, moto y camioneta en Encarnación. Consulta directa por WhatsApp desde la web.",
+  keywords = "Neumáticos, cubiertas, encarnación, paraguay, whatsapp",
   ogImage = "https://appelneumaticos.com/logo.png",
   twitterImage = "https://appelneumaticos.com/logo.png",
 }) => {

@@ -8,22 +8,22 @@ export const VehicleTypeSection = () => {
     {
       name: "Autos",
       image: autoImage,
-      alt: "Cubiertas para autos en Encarnacion",
-      description: "Opciones para ciudad, ruta y uso familiar con consulta rapida.",
+      alt: "Cubiertas para autos en Encarnación",
+      description: "Opciones para ciudad, ruta y uso familiar con consulta rápida.",
       link: "/autos/cubiertas",
     },
     {
       name: "Motos",
       image: motoImage,
-      alt: "Cubiertas para motos en Encarnacion",
+      alt: "Cubiertas para motos en Encarnación",
       description: "Alto rendimiento, alta cilindrada y enduro con foco en agarre.",
       link: "/motos/cubiertas",
     },
     {
       name: "Camionetas",
       image: pickupImage,
-      alt: "Cubiertas para camionetas y pickup en Encarnacion",
-      description: "Soluciones para trabajo, carga y ruta con resistencia y traccion.",
+      alt: "Cubiertas para camionetas y pickup en Encarnación",
+      description: "Soluciones para trabajo, carga y ruta con resistencia y tracción.",
       link: "/camioneta-pickup/cubiertas",
     },
   ];
@@ -31,9 +31,9 @@ export const VehicleTypeSection = () => {
   return (
     <section className="seo-panel seo-panel-inner" itemScope itemType="https://schema.org/ItemList">
       <div className="seo-header">
-        <span className="seo-kicker">Tipos de vehiculo</span>
+        <span className="seo-kicker">Tipos de vehículo</span>
         <h2 className="seo-title" itemProp="name">
-          Elegi la categoria correcta y consulta en un clic
+          Elegí la categoria correcta y consulta en un clic
         </h2>
         <p className="seo-copy">
           Esta grilla te lleva directo a la categoria correcta y a WhatsApp.
@@ -59,7 +59,7 @@ export const VehicleTypeSection = () => {
                 <Link className="seo-link seo-link-primary" to={vehicle.link}>
                   Ver categoria
                 </Link>
-                <span className="seo-link seo-link-secondary">Consulta rapida</span>
+                <span className="seo-link seo-link-secondary">Consulta rápida</span>
               </div>
             </div>
             <meta itemProp="position" content={index + 1} />

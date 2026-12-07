@@ -21,11 +21,11 @@ const AccesoriosCard = () => {
             <div>
               <span className="hp-badge">Cubiertas y asesoramiento</span>
               <h2 className="hp-title">
-                Elegi la medida correcta para tu auto, moto o camioneta
+                Elegí la medida correcta para tu auto, moto o camioneta
               </h2>
               <p className="hp-text">
                 Trabajamos con Pirelli, Michelin, Bridgestone, Dunlop, Firestone,
-                Durable, XDR, Brinalli y mas. Si llegaste por Google o Maps,
+                Durable, XDR, Brinalli y más. Si llegaste por Google o Maps,
                 consultanos por WhatsApp y te confirmamos stock.
               </p>
 
@@ -37,7 +37,7 @@ const AccesoriosCard = () => {
 
               <div className="hp-cta-row">
                 <a href="#productos" className="hp-btn hp-btn-primary">
-                  Ver catalogo
+                  Ver catálogo
                 </a>
                 <a
                   href={buildWhatsAppUrl(
@@ -58,12 +58,12 @@ const AccesoriosCard = () => {
                 <span>moto alto rendimiento</span>
               </div>
               <div className="hp-metric">
-                <strong>Ubicacion</strong>
+                <strong>Ubicación</strong>
                 <span>rotonda ruta internacional</span>
               </div>
               <div className="hp-metric">
                 <strong>WhatsApp</strong>
-                <span>respuesta rapida</span>
+                <span>respuesta rápida</span>
               </div>
             </div>
           </div>

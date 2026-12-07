@@ -1,80 +1,81 @@
-import { motion } from "framer-motion";
-import "../styles/homepage.css";
-import heroImage from "../images/baner.png";
+import "../styles/Hero.css";
+import storefront from "../images/frente.jpg";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
-const Hero = () => {
-  return (
-    <section
-      className="hp-section"
-      id="inicio"
-      style={{
-        backgroundImage: `linear-gradient(rgba(7, 10, 20, 0.58), rgba(7, 10, 20, 0.72)), url(${heroImage})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
-    >
-      <div className="hp-shell">
-        <div className="hp-inner">
-          <div className="hp-grid split">
-            <div>
-              <span className="hp-badge">Appel Neumaticos Showroom</span>
-              <motion.h1
-                className="hp-title"
-                initial={{ opacity: 0, y: 18 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7 }}
-              >
-                Cubiertas al mejor precio en Encarnacion
-              </motion.h1>
+const TRUST = [
+  { value: "+20.000", label: "neumáticos vendidos" },
+  { value: "15 años", label: "de experiencia" },
+  { value: "300 m", label: "de la aduana con Posadas" },
+];
 
-              <p className="hp-text">
-                Entrega rapida y asesoramiento real por WhatsApp. Encontra
-                neumaticos para auto, moto, pickup y camioneta sin vueltas.
-              </p>
+const BRANDS = ["Michelin", "Pirelli", "Bridgestone", "Dunlop", "Firestone"];
 
-              <div className="hp-pills">
-                <span>Respuestas en minutos</span>
-                <span>Paraguay y Argentina</span>
-                <span>Stock confirmado</span>
-              </div>
+// No entrance animation on purpose: the H1 is the LCP element and ships prerendered.
+const Hero = () => (
+  <section className="home-hero" id="inicio" aria-labelledby="home-hero-title">
+    <div className="home-hero-inner">
+      <div className="home-hero-copy">
+        <span className="home-hero-eyebrow">Showroom en Encarnación, Paraguay</span>
 
-              <div className="hp-cta-row">
-                <a
-                  href={buildWhatsAppUrl(
-                    appelInquiryMessage("consulta de stock y precios")
-                  )}
-                  className="hp-btn hp-btn-primary"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Consultar ahora por WhatsApp
-                </a>
-                <a href="#productos" className="hp-btn hp-btn-secondary">
-                  Ver productos
-                </a>
-              </div>
-            </div>
+        <h1 id="home-hero-title" className="home-hero-title">
+          Cubiertas y neumáticos en Encarnación{" "}
+          <span className="home-hero-accent">al mejor precio</span>
+        </h1>
 
-            <div className="hp-metrics" aria-label="Beneficios destacados">
-              <div className="hp-metric">
-                <strong>+20.000</strong>
-                <span>neumaticos vendidos</span>
-              </div>
-              <div className="hp-metric">
-                <strong>15 anos</strong>
-                <span>de experiencia</span>
-              </div>
-              <div className="hp-metric">
-                <strong>Ubicacion</strong>
-                <span>rotonda ruta internacional</span>
-              </div>
-            </div>
-          </div>
+        <p className="home-hero-lead">
+          Para auto, moto y camioneta. Mandanos la medida por WhatsApp y te
+          confirmamos precio y stock antes de que vengas al local.
+        </p>
+
+        <div className="home-hero-ctas">
+          <a
+            href={buildWhatsAppUrl(appelInquiryMessage("consulta de stock y precios"))}
+            className="home-hero-btn home-hero-btn--primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Consultar precio por WhatsApp
+          </a>
+          <a href="#productos" className="home-hero-btn home-hero-btn--ghost">
+            Ver catálogo
+          </a>
         </div>
+
+        <ul className="home-hero-trust" aria-label="Por qué elegirnos">
+          {TRUST.map((item) => (
+            <li key={item.label}>
+              <strong>{item.value}</strong>
+              <span>{item.label}</span>
+            </li>
+          ))}
+        </ul>
       </div>
-    </section>
-  );
-};
+
+      <figure className="home-hero-media">
+        <img
+          src={storefront}
+          alt="Frente del local de Appel Neumáticos Showroom en la rotonda de la Ruta Internacional, Encarnación"
+          width="678"
+          height="510"
+          fetchPriority="high"
+        />
+        <figcaption className="home-hero-caption">
+          <strong>Rotonda Ruta Internacional</strong>
+          <span>Encarnación · frente a Posadas, Misiones</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div className="home-hero-brands" aria-label="Marcas que trabajamos">
+      <span>Trabajamos con</span>
+      <ul>
+        {BRANDS.map((brand) => (
+          <li key={brand}>{brand}</li>
+        ))}
+        <li>y más</li>
+      </ul>
+    </div>
+  </section>
+);
 
 export default Hero;

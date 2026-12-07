@@ -22,7 +22,7 @@ const AutosCubiertas = () => {
       title: `${item.brand} ${item.model}`,
       copy: item.benefit,
       cta: {
-        label: "Pedir mas informacion",
+        label: "Pedir más información",
         href: buildWhatsAppUrl(appelInquiryMessage(`${item.brand} ${item.model}`)),
         target: "_blank",
         rel: "noopener noreferrer",
@@ -40,21 +40,21 @@ const AutosCubiertas = () => {
       <RouteLanding
         badge="Cubiertas para autos"
         title="Cubiertas para autos con consulta directa"
-        description="Mostramos opciones de marcas lideres y confirmamos stock por WhatsApp. Atendemos Paraguay y Argentina."
-        points={["Uso urbano", "Ruta y viajes", "Asesoramiento tecnico"]}
+        description="Mostramos opciones de marcas líderes y confirmamos stock por WhatsApp. Atendemos Paraguay y Argentina."
+        points={["Uso urbano", "Ruta y viajes", "Asesoramiento técnico"]}
         metrics={[
-          { value: "WhatsApp", label: "respuesta rapida" },
+          { value: "WhatsApp", label: "respuesta rápida" },
           { value: "Stock", label: "consultas directas" },
           { value: "Marcas", label: "reconocidas" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
+          label: "Pedir más información",
           href: buildWhatsAppUrl(appelInquiryMessage("cubiertas para autos")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Ver catalogo",
+          label: "Ver catálogo",
           href: "/#productos",
         }}
         showcase={showcase}
