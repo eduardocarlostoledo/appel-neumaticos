@@ -29,40 +29,36 @@ export const VehicleTypeSection = () => {
   ];
 
   return (
-    <section className="seo-panel seo-panel-inner" itemScope itemType="https://schema.org/ItemList">
+    <section className="seo-panel seo-panel-inner">
       <div className="seo-header">
         <span className="seo-kicker">Tipos de vehículo</span>
-        <h2 className="seo-title" itemProp="name">
-          Elegí la categoria correcta y consulta en un clic
+        <h2 className="seo-title">
+          Elegí tu vehículo y consultá en un clic
         </h2>
         <p className="seo-copy">
-          Esta grilla te lleva directo a la categoria correcta y a WhatsApp.
+          Entrá a la categoría de tu vehículo o escribinos directo por WhatsApp.
         </p>
       </div>
 
-      <div className="seo-grid-3" itemProp="itemListElement">
-        {vehicleTypes.map((vehicle, index) => (
+      <div className="seo-grid-3">
+        {vehicleTypes.map((vehicle) => (
           <article
             key={vehicle.name}
             className="seo-card"
-            itemProp="item"
-            itemScope
-            itemType="https://schema.org/Product"
           >
             <div className="seo-card-media">
-              <img loading="lazy" src={vehicle.image} alt={vehicle.alt} itemProp="image" />
+              <img loading="lazy" src={vehicle.image} alt={vehicle.alt} />
             </div>
             <div className="seo-card-body">
-              <h3 itemProp="name">Cubiertas para {vehicle.name.toLowerCase()}</h3>
-              <p itemProp="description">{vehicle.description}</p>
+              <h3>Cubiertas para {vehicle.name.toLowerCase()}</h3>
+              <p>{vehicle.description}</p>
               <div className="seo-card-links">
                 <Link className="seo-link seo-link-primary" to={vehicle.link}>
-                  Ver categoria
+                  Ver categoría
                 </Link>
                 <span className="seo-link seo-link-secondary">Consulta rápida</span>
               </div>
             </div>
-            <meta itemProp="position" content={index + 1} />
           </article>
         ))}
       </div>

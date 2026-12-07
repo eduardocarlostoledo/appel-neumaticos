@@ -86,34 +86,26 @@ const FAQ = () => {
 
           <div
             className="faq-list"
-            itemScope
-            itemType="https://schema.org/FAQPage"
           >
             {faqs.map((faq, i) => (
               <div
                 key={i}
                 className={`faq-item${open === i ? " faq-item--open" : ""}`}
-                itemScope
-                itemProp="mainEntity"
-                itemType="https://schema.org/Question"
               >
                 <button
                   className="faq-question"
                   onClick={() => setOpen(open === i ? null : i)}
                   aria-expanded={open === i}
                 >
-                  <span itemProp="name">{faq.question}</span>
+                  <span>{faq.question}</span>
                   <span className="faq-chevron" aria-hidden="true">
                     {open === i ? "−" : "+"}
                   </span>
                 </button>
                 <div
                   className="faq-answer"
-                  itemScope
-                  itemProp="acceptedAnswer"
-                  itemType="https://schema.org/Answer"
                 >
-                  <p itemProp="text">{faq.answer}</p>
+                  <p>{faq.answer}</p>
                 </div>
               </div>
             ))}

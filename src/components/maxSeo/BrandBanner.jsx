@@ -4,15 +4,13 @@ import { appelInquiryMessage, buildWhatsAppUrl } from "../../utils/whatsapp.js";
 export const BrandBanner = () => (
   <header
     className="seo-panel seo-panel-inner"
-    itemScope
-    itemType="https://schema.org/AutoPartsStore"
   >
     <div className="seo-header">
       <span className="seo-kicker">Showroom en Encarnación</span>
-      <h2 className="seo-title" itemProp="name">
+      <h2 className="seo-title">
         Appel Neumáticos Showroom
       </h2>
-      <p className="seo-copy" itemProp="description">
+      <p className="seo-copy">
         Neumáticos para auto, moto y camioneta. Especialistas en motos de alto
         rendimiento, alta cilindrada y enduro. Consultas por WhatsApp desde Paraguay
         y Argentina.
@@ -43,12 +41,5 @@ export const BrandBanner = () => (
       </a>
     </div>
 
-    <div hidden itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
-      <span itemProp="streetAddress">Rotonda Ruta Internacional - 300 m de la aduana internacional</span>
-      <span itemProp="addressLocality">Encarnación</span>
-      <span itemProp="addressRegion">Itapua</span>
-      <span itemProp="addressCountry">Paraguay</span>
-    </div>
-    <meta itemProp="openingHours" content="Mo-Sa 05:45-17:30" />
   </header>
 );

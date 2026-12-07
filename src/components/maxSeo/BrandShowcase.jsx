@@ -46,10 +46,10 @@ export const BrandShowcase = () => {
   ];
 
   return (
-    <section className="seo-panel seo-panel-inner" itemScope itemType="https://schema.org/Organization">
+    <section className="seo-panel seo-panel-inner">
       <div className="seo-header">
         <span className="seo-kicker">Marcas destacadas</span>
-        <h2 className="seo-title" itemProp="name">
+        <h2 className="seo-title">
           Marcas líderes y variedad real
         </h2>
         <p className="seo-copy">
@@ -59,11 +59,10 @@ export const BrandShowcase = () => {
       </div>
 
       <div className="seo-brand-strip">
-        <div className="seo-brand-grid" itemProp="brand" itemScope itemType="https://schema.org/Brand">
+        <div className="seo-brand-grid">
           {brands.map((brand) => (
             <div key={brand.name} className="seo-brand">
-              <img loading="lazy" src={brand.logo} alt={brand.alt} itemProp="logo" />
-              <meta itemProp="name" content={brand.name} />
+              <img loading="lazy" src={brand.logo} alt={brand.alt} />
             </div>
           ))}
         </div>
