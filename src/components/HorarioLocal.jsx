@@ -53,16 +53,8 @@ const HorarioLocal = () => (
             </div>
             <div className="hl-fact">
               <span className="hl-fact-label">Calificación Google</span>
-              <span
-                className="hl-fact-value hl-rating"
-                itemProp="aggregateRating"
-                itemScope
-                itemType="https://schema.org/AggregateRating"
-              >
-                <meta itemProp="ratingValue" content="4.9" />
-                <meta itemProp="bestRating" content="5" />
-                <meta itemProp="reviewCount" content="47" />
-                4.9 / 5 estrellas
+              <span className="hl-fact-value hl-rating">
+                4,8 / 5 · 12 opiniones
               </span>
             </div>
           </div>

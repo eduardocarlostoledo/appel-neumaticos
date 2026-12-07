@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet";
 import "../styles/ArgentinosPage.css";
+import GoogleReviews from "./GoogleReviews.jsx";
 import { buildWhatsAppUrl, appelInquiryMessage } from "../utils/whatsapp.js";
 
 const ArgentinosPage = () => (
@@ -193,6 +194,8 @@ const ArgentinosPage = () => (
           </div>
         </div>
       </section>
+
+      <GoogleReviews />
 
       {/* FAQ rápida */}
       <section className="arg-section arg-section-dark">

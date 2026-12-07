@@ -15,6 +15,7 @@ import BrandsSection from "./components/BrandsSection";
 import VehiculosCards from "./components/Vehiculoscards";
 import AboutUs from "./components/AboutUs";
 import FAQ from "./components/FAQ.jsx";
+import GoogleReviews from "./components/GoogleReviews.jsx";
 import HorarioLocal from "./components/HorarioLocal.jsx";
 
 // Secciones específicas
@@ -66,6 +67,7 @@ const HomePage = () => (
       />
     </Helmet>
     <Hero />
+    <GoogleReviews />
     
     <HorarioLocal />
     <HeroCTA />
