@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet";
 import "../styles/ArgentinosPage.css";
+import GoogleReviews from "./GoogleReviews.jsx";
 import { buildWhatsAppUrl, appelInquiryMessage } from "../utils/whatsapp.js";
 
 const ArgentinosPage = () => (
@@ -14,7 +15,6 @@ const ArgentinosPage = () => (
         name="keywords"
         content="neumáticos para argentinos paraguay, cubiertas baratas encarnación, comprar neumáticos desde posadas, gomería encarnación paraguay argentina, cubiertas michelin pirelli encarnación, neumáticos misiones paraguay"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/neumaticos-para-argentinos" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -194,6 +194,8 @@ const ArgentinosPage = () => (
           </div>
         </div>
       </section>
+
+      <GoogleReviews />
 
       {/* FAQ rápida */}
       <section className="arg-section arg-section-dark">

@@ -1,22 +1,22 @@
-import prod1 from "../images/prod1.jpg";
-import prod2 from "../images/prod2.jpg";
-import prod3 from "../images/prod3.jpg";
-import prod4 from "../images/prod4.jpg";
-import prod5 from "../images/prod5.jpg";
-import prod6 from "../images/prod6.jpg";
-import prod7 from "../images/prod7.jpg";
-import prod8 from "../images/prod8.jpg";
-import prod9 from "../images/prod9.jpg";
-import prod10 from "../images/prod10.jpg";
-import prod11 from "../images/prod11.jpg";
-import prod12 from "../images/prod12.jpg";
-import prod13 from "../images/prod13.jpg";
-import prod14 from "../images/prod14.jpg";
-import prod15 from "../images/prod15.jpg";
-import prod16 from "../images/prod16.jpg";
-import prod17 from "../images/prod17.jpg";
-import prod18 from "../images/prod18.jpg";
-import prod19 from "../images/prod19.jpg";
+import prod1 from "../images/prod1.webp";
+import prod2 from "../images/prod2.webp";
+import prod3 from "../images/prod3.webp";
+import prod4 from "../images/prod4.webp";
+import prod5 from "../images/prod5.webp";
+import prod6 from "../images/prod6.webp";
+import prod7 from "../images/prod7.webp";
+import prod8 from "../images/prod8.webp";
+import prod9 from "../images/prod9.webp";
+import prod10 from "../images/prod10.webp";
+import prod11 from "../images/prod11.webp";
+import prod12 from "../images/prod12.webp";
+import prod13 from "../images/prod13.webp";
+import prod14 from "../images/prod14.webp";
+import prod15 from "../images/prod15.webp";
+import prod16 from "../images/prod16.webp";
+import prod17 from "../images/prod17.webp";
+import prod18 from "../images/prod18.webp";
+import prod19 from "../images/prod19.webp";
 
 const productInfo = [
      {
@@ -24,8 +24,6 @@ const productInfo = [
     brand: "PIRELLI",
     model: "DIABLO ROSSO II 200/50 ZR 17",
     image: prod19,
-    rating: 4.9,
-    reviews: 130,
     tags: ["Sport", "ZR", "R17"],
     benefit: "Tracción superior en rectas y frenado en pista.",
     detail: `El neumático Pirelli Diablo Rosso II se usa para mejorar el rendimiento de las motocicletas en carretera, especialmente en condiciones de conducción deportiva. Ofrece una combinación de agarre, estabilidad y durabilidad, gracias a su diseño y materiales, optimizados para el uso en carretera. 
@@ -57,8 +55,6 @@ Está diseñado para ofrecer un rendimiento excepcional a altas velocidades y pa
     brand: "PIRELLI",
     model: "ANGEL GT 180/55 ZR 17",
     image: prod6,
-    rating: 4.8,
-    reviews: 162,
     tags: ["Touring", "Alta Gama", "R17"],
     benefit: "Máximo rendimiento en mojado y seco. Ideal para viajes largos.",
     detail: `Gran turismo: La llanta de turismo deportivo Pirelli sporty DNA
@@ -85,8 +81,6 @@ Está diseñado para ofrecer un rendimiento excepcional a altas velocidades y pa
     brand: "MICHELIN",
     model: "ANAKEE WILD-ROAD6",
     image: prod18,
-    rating: 4.9,
-    reviews: 82,
     tags: ["Adventure", "Trail", "R17"],
     benefit: "Diseñada para motos dual-sport. Seguridad en ruta y ripio.",
     detail: `Los neumáticos Michelin Anakee Wild están diseñados para motocicletas de aventura y trail, ofreciendo una combinación de rendimiento en carretera y fuera de ella. Su diseño se enfoca en proporcionar tracción, agarre, maniobrabilidad y durabilidad en diversos terrenos, desde asfalto hasta caminos de tierra y rocas. 
@@ -126,8 +120,6 @@ la.
     brand: "PIRELLI",
     model: "SPORT DEMON 140/70-17",
     image: prod19,
-    rating: 4.6,
-    reviews: 54,
     tags: ["Estabilidad", "Sport", "R17"],
     benefit:
       "Ofrece un rendimiento uniforme y progresivo en todas las condiciones de pilotaje.",
@@ -156,8 +148,6 @@ La fama de los neumáticos Pirelli se basa en su alta calidad. En muchas de las 
     brand: "PIRELLI",
     model: "SUPER CITY 90/90-18",
     image: prod11,
-    rating: 4.7,
-    reviews: 71,
     tags: ["Moto", "Urbana", "18 pulgadas"],
     benefit: "Durabilidad superior para uso diario en ciudad.",
     detail: `La cubierta Pirelli Super City 90/90-18, o el juego completo con la delantera 80/100-18 o 2.75-18, se utiliza para motos urbanas, especialmente para las de baja cilindrada (100-160cc), brindando seguridad, estabilidad y durabilidad en asfalto. Están diseñadas para ofrecer una buena tracción, confort de marcha y rendimiento, especialmente en entornos urbanos y caminos de ruta. 
@@ -188,7 +178,7 @@ Construcción: Diagonal, tanto delantera como trasera.
 Uso: Sin cámara o con cámara (según la versión). 
 
 Recomendaciones:
-Son una excelente opción para quienes buscan una cubierta confiable y con buen rendimiento en sus trayectos diarios en ciudad y ruta`,
+Son una excelente opción para quiénes buscan una cubierta confiable y con buen rendimiento en sus trayectos diarios en ciudad y ruta`,
     specifications: {
       medida: "90/90-18",
       tipo: "Diagonal",
@@ -204,8 +194,6 @@ Son una excelente opción para quienes buscan una cubierta confiable y con buen 
     brand: "RINALDI",
     model: "120/70-13 HB 37",
     image: prod2, // Scooter / Moto urbana
-    rating: 4.3,
-    reviews: 38,
     tags: ["Scooter", "Urbano", "13 pulgadas"],
     benefit: "Excelente agarre en ciudad. Ideal para scooters modernos.",
     detail: `Encontrá la seguridad y estabilidad que necesitás para recorrer aquellos caminos que tanto anhelas. Sentite confiado al conducir, garantizando la firmeza precisa en tu andar.
@@ -229,8 +217,6 @@ Este producto sin cámara contiene el aire a presión entre la cubierta y la lla
     brand: "RINALDI",
     model: "90/90-19 SH 31",
     image: prod3, // Enduro / Motocross
-    rating: 4.5,
-    reviews: 22,
     tags: ["Cross", "Enduro", "19 pulgadas"],
     benefit: "Excelente agarre en ciudad. Ideal para scooters modernos.",
     detail: `La Cubierta 90 90 19 Sh 31 Bross Cross Tacos Rpm es ideal para motocicletas de motocross que buscan un rendimiento óptimo en terrenos duros. Con un estilo de conducción deportivo, esta cubierta de la marca CHINO, línea TERCOM, ofrece una excelente adherencia en condiciones secas. Su tamaño de 90/90-19 y diámetro de llanta de 1" la hacen perfecta para la posición delantera de tu moto. Además, su índice de carga de 20 y velocidad M garantizan durabilidad y seguridad en cada viaje.`,
@@ -249,8 +235,6 @@ Este producto sin cámara contiene el aire a presión entre la cubierta y la lla
     brand: "RINALDI",
     model: "130/70-17 HB 37",
     image: prod4,
-    rating: 4.6,
-    reviews: 45,
     tags: ["Enduro", "Todo Terreno", "19 pulgadas"],
     benefit: "Cubierta de tacos para uso mixto, diseñada para tierra y barro.",
     detail: `Mejora la experiencia de conducción de tu moto con la cubierta trasera Rinaldi HB 37 sin cámara de 130/70-17 T 62. Esta cubierta de alta calidad, diseñada para adaptarse a llantas de R17, ofrece un rendimiento excepcional y una mayor durabilidad. Con un ancho de sección de 130 mm y una relación de aspecto de 70, esta cubierta proporciona un agarre óptimo en la carretera, lo que se traduce en una conducción más segura y estable. Además, su índice de velocidad T y su índice de carga 62 garantizan un desempeño adecuado para soportar el peso de tu moto y alcanzar velocidades moderadas sin problemas. No dejes pasar la oportunidad de mejorar la calidad y seguridad de tu moto con esta cubierta trasera Rinaldi HB 37.
@@ -270,8 +254,6 @@ Este producto sin cámara contiene el aire a presión entre la cubierta y la lla
     brand: "RINALDI",
     model: "90/90-18 BS 31",
     image: prod5,
-    rating: 4.4,
-    reviews: 31,
     tags: ["Moto Calle", "18 pulgadas", "Alto Rendimiento"],
     benefit: "Cubierta para motos de calle con estabilidad en ruta.",
     detail: `Encontrá la seguridad y estabilidad que necesitás para recorrer aquellos caminos que tanto anhelas. Sentite confiado al conducir, garantizando la firmeza precisa en tu andar.
@@ -301,8 +283,6 @@ Es un neumático que se caracteriza por una gran dureza y mayor duración, ideal
     brand: "URATURN",
     model: "ENERGY MOZZO SPORT 255/40 R17 98W XL",
     image: prod7,
-    rating: 4.2,
-    reviews: 40,
     tags: ["Auto Compacto", "R17", "270km/h"],
     benefit: "Cubierta económica con diseño de canaleta para buen drenaje.",
     detail: `
@@ -332,8 +312,6 @@ Características
     brand: "URATURN",
     model: "MOZZO SPORT 155/80R13",
     image: prod8,
-    rating: 4.3,
-    reviews: 61,
     tags: ["Auto", "Ciudad", "Performance"],
     benefit: "Cubierta equilibrada entre confort, duración y tracción.",
     detail: `Obtenga un desempeño y una calidad premium que también libera sus finanzas
@@ -364,8 +342,6 @@ Audi A4, BMW 1 Series, BMW 3 Series, BMW 5 Series, BMW Z4, Buick LaCrosse, Cadil
     brand: "URATURN ENERGY",
     model: "ENERGY MOZZO SPORT 245/65 R17 98W XL",
     image: prod9,
-    rating: 4.5,
-    reviews: 88,
     tags: ["SUV", "Pickup", "All-Terrain"],
     benefit: "Diseñada para tracción y estabilidad en caminos mixtos.",
     detail: `Solución de kilometraje largo
@@ -394,8 +370,6 @@ Solución de alta carga
     brand: "URATURN ENERGY",
     model: "MOZZO SPORT 245/65 R17",
     image: prod10,
-    rating: 4.7,
-    reviews: 71,
     tags: ["Camioneta", "Urbana", "R17"],
     benefit: "Durabilidad superior para uso diario en ciudad.",
     detail: `Solución de kilometraje largo
@@ -425,8 +399,6 @@ Solución de alta carga
     brand: "URATURN ENERGY",
     model: "MOZZO SPORT R 17",
     image: prod12,
-    rating: 4.8,
-    reviews: 102,
     tags: ["Sport", "Street", "R17"],
     benefit:
       "Adherencia excelente en curvas rápidas. Ideal para motos deportivas.",
@@ -459,8 +431,6 @@ Audi A4, BMW 1 Series, BMW 3 Series, BMW 5 Series, BMW Z4, Buick LaCrosse, Cadil
     brand: "PIRELLI",
     model: "DIABLO ROSSO II 190/55 ZR 17",
     image: prod13,
-    rating: 4.8,
-    reviews: 115,
     tags: ["Sport", "ZR", "R17"],
     benefit: "Cubierta trasera de alto rendimiento para manejo agresivo.",
     detail: `El neumático Pirelli Diablo Rosso II se usa para mejorar el rendimiento de las motocicletas en carretera, especialmente en condiciones de conducción deportiva. Ofrece una combinación de agarre, estabilidad y durabilidad, gracias a su diseño y materiales, optimizados para el uso en carretera. 
@@ -484,8 +454,6 @@ Está diseñado para ofrecer un rendimiento excepcional a altas velocidades y pa
     brand: "RINALDI",
     model: "3.50-10 BS 32",
     image: prod1,
-    rating: 4.4,
-    reviews: 20,
     tags: ["Scooter", "10 pulgadas"],
     benefit: "Para scooters livianos con excelente agarre urbano.",
     detail: `Encuentre la seguridad y la estabilidad que necesita para viajar por las carreteras que tanto desea. Siéntete seguro al pedalear y asegura un agarre preciso durante tu viaje.
@@ -509,8 +477,6 @@ Este producto con cámara es la versión más tradicional y económica del merca
     brand: "URATURN",
     model: "245/75R17 SUV",
     image: prod16,
-    rating: 4.5,
-    reviews: 59,
     tags: ["SUV", "All-Terrain", "Pickup"],
     benefit: "Estabilidad en terrenos mixtos y carga pesada.",
     detail: `Los neumáticos Duraturn 245/75 R17, específicamente el modelo Travia A/T, son ideales para vehículos SUV y camiones que buscan rendimiento tanto en carretera como fuera de ella. Ofrecen tracción superior en terrenos difíciles y mayor durabilidad, con beneficios como mejor manejo en carretera y protección contra cortes y daños. 
@@ -542,8 +508,6 @@ La conducción es cómoda tanto en carretera como fuera de ella, con una banda d
     brand: "RINALDI",
     model: "90/90-21 RMX",
     image: prod13,
-    rating: 4.6,
-    reviews: 33,
     tags: ["Enduro", "Cross", "21 pulgadas"],
     benefit: "Cubierta delantera de tacos para motos enduro o cross.",
     detail: `Encontrá la seguridad y estabilidad que necesitás para recorrer aquellos caminos que tanto anhelas. Sentite confiado al conducir, garantizando la firmeza precisa en tu andar.
@@ -574,8 +538,6 @@ La rigidez, resistencia y alta flexibilidad te permitirá circular en terrenos d
     brand: "PIRELLI",
     model: "ANGEL GT 180/55 ZR 17",
     image: prod6,
-    rating: 4.8,
-    reviews: 162,
     tags: ["Touring", "Alta Gama", "R17"],
     benefit: "Máximo rendimiento en mojado y seco. Ideal para viajes largos.",
     detail: `Gran turismo: La llanta de turismo deportivo Pirelli sporty DNA
@@ -601,8 +563,6 @@ La rigidez, resistencia y alta flexibilidad te permitirá circular en terrenos d
     brand: "URATURN",
     model: "245/75R17 SUV",
     image: prod16,
-    rating: 4.5,
-    reviews: 59,
     tags: ["SUV", "All-Terrain", "Pickup"],
     benefit: "Estabilidad en terrenos mixtos y carga pesada.",
     detail: `Los neumáticos Duraturn 245/75 R17, específicamente el modelo Travia A/T, son ideales para vehículos SUV y camiones que buscan rendimiento tanto en carretera como fuera de ella. Ofrecen tracción superior en terrenos difíciles y mayor durabilidad, con beneficios como mejor manejo en carretera y protección contra cortes y daños. 

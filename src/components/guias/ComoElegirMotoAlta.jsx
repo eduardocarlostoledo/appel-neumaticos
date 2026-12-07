@@ -15,10 +15,6 @@ const ComoElegirMotoAlta = () => (
         name="keywords"
         content="cubiertas moto alta cilindrada, neumáticos deportivos moto, Pirelli Diablo Rosso, Michelin Pilot, neumáticos moto Encarnación Paraguay, cubiertas para naked"
       />
-      <link
-        rel="canonical"
-        href="https://appelneumaticos.com/guias/como-elegir-cubierta-moto-alta-cilindrada"
-      />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",

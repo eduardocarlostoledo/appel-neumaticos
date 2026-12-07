@@ -12,12 +12,12 @@ const Footer = () => {
             <Link to="/">Home</Link>
             <a href="/#productos">Productos</a>
             <a href="/#marcas">Marcas destacadas</a>
-            <a href="/#sucursales">Ubicacion</a>
+            <a href="/#sucursales">Ubicación</a>
             <a href="/#faq">Preguntas frecuentes</a>
           </div>
 
           <div className="footer-column">
-            <h4>Categorias</h4>
+            <h4>Categorías</h4>
             <Link to="/autos/cubiertas">Cubiertas para autos</Link>
             <Link to="/motos/cubiertas">Cubiertas para motos</Link>
             <Link to="/camioneta-pickup/cubiertas">Cubiertas para camionetas</Link>
@@ -33,30 +33,32 @@ const Footer = () => {
           </div>
 
           <div className="footer-column">
-            <h4>Guias y recursos</h4>
-            <Link to="/guias">Centro de guias</Link>
+            <h4>Guías y recursos</h4>
+            <Link to="/guias">Centro de guías</Link>
             <Link to="/guias/como-elegir-cubierta-moto-alta-cilindrada">
-              Como elegir cubiertas para motos
+              Cómo elegir cubiertas para motos
             </Link>
             <Link to="/guias/michelin-vs-pirelli-diferencias">
               Michelin vs Pirelli
             </Link>
             <Link to="/servicios/balanceo">Balanceo</Link>
+            <Link to="/servicios/alineacion">Alineación</Link>
+            <Link to="/gomeria-encarnacion">Gomería en Encarnación</Link>
           </div>
 
           <div className="footer-column">
-            <h4>Informacion</h4>
-            <Link to="/quienes-somos">Quienes somos</Link>
+            <h4>Información</h4>
+            <Link to="/quienes-somos">Quiénes somos</Link>
             <Link to="/contacto">Contacto</Link>
-            <Link to="/politica-de-privacidad">Politica de privacidad</Link>
-            <a href="/security-policy">Politica de seguridad</a>
+            <Link to="/politica-de-privacidad">Política de privacidad</Link>
+            <a href="/security-policy">Política de seguridad</a>
           </div>
 
           <div className="footer-column">
             <h4>Contacto</h4>
             <a
               href={buildWhatsAppUrl(
-                appelInquiryMessage("informacion general desde el sitio")
+                appelInquiryMessage("información general desde el sitio")
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -76,7 +78,7 @@ const Footer = () => {
         </div>
 
         <div className="contact-info">
-          <p>© {new Date().getFullYear()} Appel  Neumaticos Showroom - Todos los derechos reservados</p>
+          <p>© {new Date().getFullYear()} Appel Neumáticos Showroom - Todos los derechos reservados</p>
           <p>Sitio informativo con consultas centralizadas por WhatsApp.</p>
           <p>
             Desarrollado por{" "}

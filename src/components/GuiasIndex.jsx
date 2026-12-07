@@ -33,7 +33,6 @@ const GuiasIndex = () => (
         name="keywords"
         content="guías neumáticos, elegir cubiertas, michelin vs pirelli, neumáticos alta cilindrada, appel neumáticos, encarnación paraguay"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/guias" />
     </Helmet>
 
     <section className="guias-index-section">

@@ -6,11 +6,11 @@ export const PricingSection = () => (
     <div className="seo-header">
       <span className="seo-kicker">Consulta y stock</span>
       <h2 className="seo-title" itemProp="name">
-        Escribi al WhatsApp y te enviamos informacion del amplio stock y variedad
+        Escribí al WhatsApp y te enviamos información del amplio stock y variedad
       </h2>
       <p className="seo-copy">
-        Appel Neumaticos Showroom estamos en Instagram, Tik Tok, tenemos variedad
-        de precios, modelos y disenos. Enviamos a Posadas Misiones y Argentina.
+        Appel Neumáticos Showroom estamos en Instagram, TikTok, tenemos variedad
+        de precios, modelos y diseños. Enviamos a Posadas, Misiones y Argentina.
       </p>
     </div>
 
@@ -28,7 +28,7 @@ export const PricingSection = () => (
         <p>La consulta termina en WhatsApp con mensaje desde appelneumaticos.com.</p>
       </article>
       <article className="seo-cta-card">
-        <strong>Ver categorias</strong>
+        <strong>Ver categorías</strong>
         <div className="seo-card-links" style={{ marginTop: "0.75rem" }}>
           <Link className="seo-link seo-link-secondary" to="/autos/cubiertas">
             Autos

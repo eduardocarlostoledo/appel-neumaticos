@@ -1,0 +1,48 @@
+.wa-float {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 998;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 56px;
+  padding: 0 1.1rem 0 0.9rem;
+  border-radius: 999px;
+  background: #25d366;
+  color: #062e16;
+  font-weight: 800;
+  font-size: 0.95rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.wa-float:hover {
+  background: #3ee07a;
+  transform: translateY(-2px);
+}
+
+.wa-float:focus-visible {
+  outline: 2px solid #facc15;
+  outline-offset: 3px;
+}
+
+/* Desktop already has the WhatsApp CTA in the navbar: show icon only. */
+@media (min-width: 1025px) {
+  .wa-float {
+    width: 56px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .wa-float-label {
+    display: none;
+  }
+}
+
+/* Keep the footer's last line reachable behind the floating button. */
+@media (max-width: 1024px) {
+  .footer {
+    padding-bottom: 5.5rem;
+  }
+}

@@ -1,0 +1,67 @@
+.gom-section {
+  padding: 0 1.25rem clamp(2rem, 5vw, 3.5rem);
+}
+
+.gom-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gom-title {
+  margin: 0 0 1.25rem;
+  color: #fff;
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.gom-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.gom-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.25rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.gom-card h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.gom-card p {
+  margin: 0;
+  flex: 1;
+  color: rgba(226, 232, 240, 0.82);
+  line-height: 1.55;
+}
+
+.gom-card a,
+.gom-note a {
+  color: #facc15;
+  font-weight: 700;
+}
+
+.gom-note {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: rgba(250, 204, 21, 0.06);
+  border: 1px solid rgba(250, 204, 21, 0.2);
+}
+
+.gom-note p {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.86);
+  line-height: 1.65;
+}

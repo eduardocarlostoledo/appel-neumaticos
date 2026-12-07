@@ -15,10 +15,6 @@ const MichelinVsPirelli = () => (
         name="keywords"
         content="Michelin vs Pirelli, diferencias Michelin Pirelli, cuál neumático elegir, cubiertas Encarnación Paraguay, Appel Neumáticos, comparativa marcas neumáticos"
       />
-      <link
-        rel="canonical"
-        href="https://appelneumaticos.com/guias/michelin-vs-pirelli-diferencias"
-      />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -135,7 +131,7 @@ const MichelinVsPirelli = () => (
             dinámica. Los modelos sport como el Pirelli P Zero y el Diablo Rosso
             pueden desgastarse más rápido si se los usa de forma intensa, pero el
             rendimiento que ofrecen mientras dura la goma justifica esa diferencia
-            para quienes priorizan la experiencia de conducción.
+            para quiénes priorizan la experiencia de conducción.
           </p>
 
           <h2>Comparativa para autos</h2>

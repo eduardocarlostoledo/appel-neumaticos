@@ -26,7 +26,7 @@ const MichelinCardAuto = () => {
 
       <div className="michelin-meta">
         <span className="type">Touring</span>
-        <p className="luxury">Conduccion silenciosa y eficiente.</p>
+        <p className="luxury">Conducción silenciosa y eficiente.</p>
         <a
           href={buildWhatsAppUrl(appelInquiryMessage("Michelin para autos"))}
           className="details-link"

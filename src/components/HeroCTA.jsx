@@ -1,4 +1,4 @@
-import mockupImg from "../images/mockup.png";
+import mockupImg from "../images/mockup.webp";
 import "../styles/HeroCTA.css";
 import { buildWhatsAppUrl, appelInquiryMessage } from "../utils/whatsapp.js";
 

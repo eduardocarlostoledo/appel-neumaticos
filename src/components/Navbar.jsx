@@ -1,99 +1,66 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 import "../../src/styles/Navbar.css";
-import logo from "../images/logo.png";
+import logo from "../images/logo.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
+
+const LINKS = [
+  { to: "/autos/cubiertas", label: "Autos" },
+  { to: "/motos/cubiertas", label: "Motos" },
+  { to: "/camioneta-pickup/cubiertas", label: "Camionetas" },
+  { to: "/marcas-appel-neumaticos-showroom", label: "Marcas" },
+  { to: "/neumaticos-para-argentinos", label: "Desde Argentina" },
+  { to: "/sucursales", label: "Cómo llegar" },
+];
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-
-  const handleLinkClick = () => {
-    setMenuOpen(false);
-  };
+  const close = () => setMenuOpen(false);
 
   return (
-    <nav className="navbar">
-      <section className="layout">
-        <div className="grow1">
-          <a className="logo" href="/">
-            <img
-              loading="lazy"
-              src={logo}
-              alt="Appel  Neumaticos Showroom Encarnacion"
-              className="logo-image"
-            />
-          </a>
-        </div>
+    <header className="site-nav">
+      <nav className="site-nav-inner" aria-label="Principal">
+        <Link to="/" className="site-nav-brand" onClick={close}>
+          <img src={logo} alt="" width="44" height="44" className="site-nav-logo" />
+          <span className="site-nav-brand-text">
+            <strong>Appel Neumáticos</strong>
+            <small>Showroom · Encarnación</small>
+          </span>
+        </Link>
 
-        <div className="grow1">
-          <div className="navbar-brand">
-            <h1 className="company-name">Appel  NEUMATICOS</h1>
-            <h2 className="company-name-sub">SHOWROOM</h2>
-          </div>
-        </div>
+        <button
+          type="button"
+          className="site-nav-toggle"
+          onClick={() => setMenuOpen((open) => !open)}
+          aria-expanded={menuOpen}
+          aria-controls="site-nav-menu"
+          aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
+        >
+          <span aria-hidden="true">{menuOpen ? "✕" : "☰"}</span>
+        </button>
 
-        <div className="grow1">
-          <ul className={`navbar-menu ${menuOpen ? "show" : ""}`}>
-            <li>
-              <Link to="/" onClick={handleLinkClick}>
-                Inicio
-              </Link>
+        <ul id="site-nav-menu" className={`site-nav-menu ${menuOpen ? "is-open" : ""}`}>
+          {LINKS.map((link) => (
+            <li key={link.to}>
+              <NavLink to={link.to} onClick={close}>
+                {link.label}
+              </NavLink>
             </li>
-            <li>
-              <Link to="/autos/cubiertas" onClick={handleLinkClick}>
-                Autos
-              </Link>
-            </li>
-            <li>
-              <Link to="/motos/cubiertas" onClick={handleLinkClick}>
-                Motos
-              </Link>
-            </li>
-            <li>
-              <Link to="/camioneta-pickup/cubiertas" onClick={handleLinkClick}>
-                Camionetas
-              </Link>
-            </li>
-            <li>
-              <Link to="/marcas-appel-neumaticos-showroom" onClick={handleLinkClick}>
-                Marcas
-              </Link>
-            </li>
-            <li>
-              <Link to="/sucursales" onClick={handleLinkClick}>
-                Sucursales
-              </Link>
-            </li>
-            <li>
-              <Link to="/quienes-somos" onClick={handleLinkClick}>
-                Acerca
-              </Link>
-            </li>
-            <li>
-              <a
-                href={buildWhatsAppUrl(
-                  appelInquiryMessage("contacto desde el menu principal")
-                )}
-                className="contact-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                WhatsApp
-              </a>
-            </li>
-          </ul>
-
-          <button
-            type="button"
-            className="menu-toggle"
-            onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Abrir menu"
-          >
-            ☰
-          </button>
-        </div>
-      </section>
-    </nav>
+          ))}
+          <li>
+            <a
+              href={buildWhatsAppUrl(appelInquiryMessage("contacto desde el menú principal"))}
+              className="site-nav-cta"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={close}
+            >
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
   );
 };
 

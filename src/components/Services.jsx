@@ -54,14 +54,14 @@ const Services = () => {
     <section className="services" id="productos">
       <div className="services-shell">
         <div className="services-hero">
-          <span className="services-badge">Catalogo destacado</span>
-          <h2>Neumaticos para auto, moto y camioneta</h2>
+          <span className="services-badge">Catálogo destacado</span>
+          <h2>Neumáticos para auto, moto y camioneta</h2>
           <p className="services-description">
             Marcas nacionales e importadas. Motos de baja y alta cilindrada,
             enduro y cross. Te asesoramos en minutos por WhatsApp.
           </p>
           <div className="services-pills" aria-label="Beneficios clave">
-            <span>Atencion inmediata</span>
+            <span>Atención inmediata</span>
             <span>Precios actualizados</span>
             <span>Stock disponible</span>
             <span>Envios a Posadas y Argentina</span>
@@ -99,7 +99,7 @@ const Services = () => {
               type="button"
               className="arrow-btn arrow-btn--next"
               onClick={() => scrollCarousel(1)}
-              aria-label="Ver mas productos"
+              aria-label="Ver más productos"
             >
               →
             </button>
@@ -123,19 +123,11 @@ const Services = () => {
                 <div className="product-info">
                   <div className="product-topline">
                     <h3 className="brand-product">{item.brand}</h3>
-                    <div
-                      className="rating"
-                      aria-label={`Calificacion ${item.rating} sobre 5`}
-                    >
-                      <span>★★★★★</span>
-                      <span className="score">{item.rating}/5</span>
-                      <span className="reviews">({item.reviews})</span>
-                    </div>
                   </div>
 
                   <h4 className="model-product">{item.model}</h4>
 
-                  <div className="tags" aria-label="Caracteristicas">
+                  <div className="tags" aria-label="Características">
                     {item.tags.map((tag) => (
                       <span className="tag" key={tag}>
                         #{tag}
@@ -169,7 +161,7 @@ const Services = () => {
           ) : (
             <div className="empty-state">
               <h3>Sin productos en esta categoria</h3>
-              <p>Consultanos por WhatsApp para mas opciones.</p>
+              <p>Consultanos por WhatsApp para más opciones.</p>
             </div>
           )}
         </div>

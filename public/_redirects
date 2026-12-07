@@ -1,1 +1,7 @@
-/*    /index.html   200
+# Legacy / malformed URLs seen in Search Console
+/neumaticos-for-argentinos               /neumaticos-para-argentinos           301
+/marcas-appel-Neum%C3%A1ticos-showroom   /marcas-appel-neumaticos-showroom     301
+/marcas-appel-Neumáticos-showroom        /marcas-appel-neumaticos-showroom     301
+
+# Prerendered pages are served as static files; anything else is a real 404.
+/*    /404.html   404

@@ -8,9 +8,8 @@ const Sucursales = () => {
         <title>Sucursales | Appel Neumáticos Showroom</title>
         <meta
           name="description"
-          content="Appel Neumáticos Showroom en Encarnacion, Paraguay. Rotonda Ruta Internacional a 300 m de la aduana. Consultas por WhatsApp."
+          content="Appel Neumáticos Showroom en Encarnación, Paraguay. Rotonda Ruta Internacional a 300 m de la aduana. Consultas por WhatsApp."
         />
-        <link rel="canonical" href="https://appelneumaticos.com/#sucursales" />
       </Helmet>
 
       <div className="hp-shell">
@@ -18,7 +17,7 @@ const Sucursales = () => {
           <div className="hp-grid split">
             <div>
               <span className="hp-badge">Sucursal principal</span>
-              <h2 className="hp-title">Encarnacion, Paraguay</h2>
+              <h1 className="hp-title">Cómo llegar a Appel Neumáticos en Encarnación</h1>
               <p className="hp-text">
                 Rotonda Ruta Internacional, a 300 m de la aduana. Te atendemos
                 por WhatsApp para confirmar stock y medidas.
@@ -35,7 +34,7 @@ const Sucursales = () => {
                 </a>
                 <a
                   href={buildWhatsAppUrl(
-                    appelInquiryMessage("ubicacion y sucursales")
+                    appelInquiryMessage("ubicación y sucursales")
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -69,7 +68,7 @@ const Sucursales = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Ver ubicacion
+                    Ver ubicación
                   </a>
                 </div>
               </div>

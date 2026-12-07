@@ -14,7 +14,6 @@ const MichelinPage = () => (
         name="keywords"
         content="neumáticos Michelin Encarnación, cubiertas Michelin Paraguay, Michelin Pilot Sport, Michelin Primacy, Michelin moto Paraguay, distribuidor Michelin Encarnación"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/marcas/michelin" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -124,7 +123,7 @@ const MichelinPage = () => (
               },
               {
                 modelo: "Michelin CrossClimate 2",
-                desc: "Neumático todo-tiempo que funciona en verano, invierno y lluvia intensa. Para quienes buscan un solo set de cubiertas con rendimiento seguro en todas las condiciones.",
+                desc: "Neumático todo-tiempo que funciona en verano, invierno y lluvia intensa. Para quiénes buscan un solo set de cubiertas con rendimiento seguro en todas las condiciones.",
               },
               {
                 modelo: "Michelin Pilot Sport 4 / 4S",
@@ -168,7 +167,7 @@ const MichelinPage = () => (
               {
                 perfil: "Viajero frecuente en ruta",
                 detalle:
-                  "La estabilidad a alta velocidad y el rendimiento en mojado de Michelin son ideales para quienes hacen viajes largos con frecuencia.",
+                  "La estabilidad a alta velocidad y el rendimiento en mojado de Michelin son ideales para quiénes hacen viajes largos con frecuencia.",
               },
               {
                 perfil: "Motociclista touring",
@@ -178,7 +177,7 @@ const MichelinPage = () => (
               {
                 perfil: "Conductor que prioriza seguridad",
                 detalle:
-                  "Michelin es la elección de quienes no quieren compromisos en frenada bajo lluvia y valoran la predictibilidad del neumático en límite.",
+                  "Michelin es la elección de quiénes no quieren compromisos en frenada bajo lluvia y valoran la predictibilidad del neumático en límite.",
               },
             ].map((u) => (
               <div key={u.perfil} className="marca-use">

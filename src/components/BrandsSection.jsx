@@ -2,13 +2,13 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import "../styles/homepage.css";
 
-import bridgestoneLogo from "../images/logos/bridgestone.jpg";
+import bridgestoneLogo from "../images/logos/bridgestone.webp";
 import dunlopLogo from "../images/logos/dunlop.png";
-import firestoneLogo from "../images/logos/firestone.png";
-import durableLogo from "../images/logos/durable.png";
+import firestoneLogo from "../images/logos/firestone.webp";
+import durableLogo from "../images/logos/durable.webp";
 import michelinLogo from "../images/logos/michelin.png";
-import pirelliLogo from "../images/logos/pirelli.png";
-import xbriLogo from "../images/logos/xbri.png";
+import pirelliLogo from "../images/logos/pirelli.webp";
+import xbriLogo from "../images/logos/xbri.webp";
 
 const BrandsSection = () => {
   const brands = [
@@ -34,10 +34,10 @@ const BrandsSection = () => {
           <div className="hp-grid">
             <div>
               <span className="hp-badge">Marcas disponibles</span>
-              <h2 className="hp-title">Marcas lideres y alternativas reales</h2>
+              <h2 className="hp-title">Marcas líderes y alternativas reales</h2>
               <p className="hp-text">
                 Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR,
-                Brinalli y mas. Consultanos por disponibilidad y medidas.
+                Brinalli y más. Consultanos por disponibilidad y medidas.
               </p>
             </div>
 

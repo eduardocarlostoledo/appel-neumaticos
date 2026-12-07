@@ -14,32 +14,32 @@ const Contact = () => {
         <title>Contacto | Appel Neumáticos Showroom</title>
         <meta
           name="description"
-          content="Contacta a Appel Neumáticos Showroom en Encarnacion. Consultas por WhatsApp para auto, moto y camioneta."
+          content="Contacta a Appel Neumáticos Showroom en Encarnación. Consultas por WhatsApp para auto, moto y camioneta."
         />
       </Helmet>
 
       <RouteLanding
         badge="Contacto"
         title="WhatsApp directo para consultas y stock"
-        description="La forma mas rapida de comprar es por WhatsApp. Indicanos marca, medida y tipo de vehiculo y te respondemos con stock y opciones."
+        description="La forma más rápida de comprar es por WhatsApp. Indicanos marca, medida y tipo de vehículo y te respondemos con stock y opciones."
         points={[
           "WhatsApp principal",
-          "Ubicacion clara",
-          "Consulta rapida",
+          "Ubicación clara",
+          "Consulta rápida",
         ]}
         metrics={[
-          { value: "05:45-17:30", label: "lunes a sabado" },
-          { value: "Encarnacion", label: "Itapua, Paraguay" },
+          { value: "05:45-17:30", label: "lunes a sábado" },
+          { value: "Encarnación", label: "Itapua, Paraguay" },
           { value: "WhatsApp", label: "respuesta directa" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
+          label: "Pedir más información",
           href: buildWhatsAppUrl(appelInquiryMessage("contacto general")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Ver ubicacion",
+          label: "Ver ubicación",
           href: "/#sucursales",
         }}
       >
@@ -60,7 +60,7 @@ const Contact = () => {
         >
           <article className="hp-card">
             <div className="hp-card-body">
-              <h2 className="hp-card-title">Telefono</h2>
+              <h2 className="hp-card-title">Teléfono</h2>
               <p className="hp-card-copy">+595 982 706 757</p>
             </div>
           </article>
@@ -74,7 +74,7 @@ const Contact = () => {
           </article>
           <article className="hp-card">
             <div className="hp-card-body">
-              <h2 className="hp-card-title">Direccion</h2>
+              <h2 className="hp-card-title">Dirección</h2>
               <p className="hp-card-copy">
                 Rotonda Ruta Internacional, a 300 m de la aduana.
               </p>

@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 function NeumaticosMichelin() {
   const pageTitle = "Neumáticos Michelin en Encarnación | Appel Neumáticos";
   const pageDescription =
-    "Consulta Neumáticos Michelin para auto, moto y camioneta en Encarnacion. Atencion por WhatsApp para Paraguay y Argentina.";
+    "Consulta Neumáticos Michelin para auto, moto y camioneta en Encarnación. Atención por WhatsApp para Paraguay y Argentina.";
   const canonicalUrl = "https://www.appelneumaticos.com/Neumáticos-michelin";
 
   return (
@@ -12,7 +12,6 @@ function NeumaticosMichelin() {
       <Helmet>
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <link rel="canonical" href={canonicalUrl} />
 
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />

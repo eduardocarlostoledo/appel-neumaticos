@@ -8,11 +8,11 @@ const Location = () => {
         <div className="hp-inner">
           <div className="hp-grid split">
             <div>
-              <span className="hp-badge">Ubicacion</span>
-              <h2 className="hp-title">Visitanos en Encarnacion o consulta online</h2>
+              <span className="hp-badge">Ubicación</span>
+              <h2 className="hp-title">Visitanos en Encarnación o consulta online</h2>
               <p className="hp-text">
                 Estamos en la rotonda de la ruta internacional, a 300 m de la
-                aduana. Si venis desde Google o Maps, consultanos por WhatsApp
+                aduana. Si venís desde Google o Maps, consultanos por WhatsApp
                 para confirmar stock y medidas antes de venir.
               </p>
 
@@ -27,7 +27,7 @@ const Location = () => {
                 </a>
                 <a
                   href={buildWhatsAppUrl(
-                    appelInquiryMessage("ubicacion y mas informacion")
+                    appelInquiryMessage("ubicación y más información")
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -41,15 +41,15 @@ const Location = () => {
             <div>
               <div className="hp-metrics">
                 <div className="hp-metric">
-                  <strong>Encarnacion</strong>
+                  <strong>Encarnación</strong>
                   <span>Itapua, Paraguay</span>
                 </div>
                 <div className="hp-metric">
-                  <strong>Lunes a Sabado</strong>
+                  <strong>Lunes a Sábado</strong>
                   <span>05:45 a 17:30</span>
                 </div>
                 <div className="hp-metric">
-                  <strong>Atencion</strong>
+                  <strong>Atención</strong>
                   <span>WhatsApp e Instagram</span>
                 </div>
               </div>
@@ -68,7 +68,7 @@ const Location = () => {
                 </p>
                 <div className="hp-pills">
                   <span>Consultas Paraguay y Argentina</span>
-                  <span>Atencion directa</span>
+                  <span>Atención directa</span>
                 </div>
               </div>
             </div>

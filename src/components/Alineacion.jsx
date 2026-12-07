@@ -11,31 +11,31 @@ const Alineacion = () => {
   return (
     <>
       <Helmet>
-        <title>Servicio de Alineacion en Encarnación | Appel Neumáticos</title>
+        <title>Servicio de Alineación en Encarnación | Appel Neumáticos</title>
         <meta
           name="description"
-          content="Alineacion para autos y camionetas en Encarnacion. Consultas por WhatsApp."
+          content="Alineación para autos y camionetas en Encarnación. Consultas por WhatsApp."
         />
       </Helmet>
 
       <RouteLanding
-        badge="Servicio de alineacion"
-        title="Alineacion para seguridad y desgaste parejo"
-        description="Si sentis que el vehiculo tira hacia un lado o cambiaste cubiertas, consulta por alineacion. Coordinamos por WhatsApp."
+        badge="Servicio de alineación"
+        title="Alineación para seguridad y desgaste parejo"
+        description="Si sentís que el vehículo tira hacia un lado o cambiaste cubiertas, consulta por alineación. Coordinamos por WhatsApp."
         points={["Seguridad", "Desgaste parejo", "Confort"]}
         metrics={[
           { value: "Control", label: "mejor manejo" },
-          { value: "Consumo", label: "mas eficiente" },
+          { value: "Consumo", label: "más eficiente" },
           { value: "WhatsApp", label: "consulta directa" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
-          href: buildWhatsAppUrl(appelInquiryMessage("servicio de alineacion")),
+          label: "Pedir más información",
+          href: buildWhatsAppUrl(appelInquiryMessage("servicio de alineación")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Ver ubicacion",
+          label: "Ver ubicación",
           href: "/#sucursales",
         }}
       />

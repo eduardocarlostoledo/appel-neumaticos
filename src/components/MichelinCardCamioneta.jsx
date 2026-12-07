@@ -1,5 +1,5 @@
 import "../styles/MichelinCard.css";
-import camionetaImage from "../images/cars/hilux.jpeg";
+import camionetaImage from "../images/cars/hilux.webp";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../utils/whatsapp.js";
 
 const MichelinCardCamioneta = () => {
@@ -8,7 +8,7 @@ const MichelinCardCamioneta = () => {
       <div className="michelin-card-content">
         <div className="michelin-info">
           <p className="michelin-subtitle">CAMIONETA / PICKUP</p>
-          <h2 className="michelin-title">Carga, traccion y resistencia</h2>
+          <h2 className="michelin-title">Carga, tracción y resistencia</h2>
           <p className="michelin-description">
             Consultanos por Michelin para camionetas y pickups. Confirmamos
             medida, uso y stock por WhatsApp.

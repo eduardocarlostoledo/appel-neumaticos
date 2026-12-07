@@ -1,10 +1,10 @@
-import bridgestoneLogo from "../../images/logos/bridgestone.jpg";
+import bridgestoneLogo from "../../images/logos/bridgestone.webp";
 import dunlopLogo from "../../images/logos/dunlop.png";
-import firestoneLogo from "../../images/logos/firestone.png";
-import durableLogo from "../../images/logos/durable.png";
+import firestoneLogo from "../../images/logos/firestone.webp";
+import durableLogo from "../../images/logos/durable.webp";
 import michelinLogo from "../../images/logos/michelin.png";
-import pirelliLogo from "../../images/logos/pirelli.png";
-import xbriLogo from "../../images/logos/xbri.png";
+import pirelliLogo from "../../images/logos/pirelli.webp";
+import xbriLogo from "../../images/logos/xbri.webp";
 
 export const BrandShowcase = () => {
   const brands = [
@@ -50,11 +50,11 @@ export const BrandShowcase = () => {
       <div className="seo-header">
         <span className="seo-kicker">Marcas destacadas</span>
         <h2 className="seo-title" itemProp="name">
-          Marcas lideres y variedad real
+          Marcas líderes y variedad real
         </h2>
         <p className="seo-copy">
           Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR,
-          Brinalli y mas. Consulta disponibilidad por WhatsApp.
+          Brinalli y más. Consulta disponibilidad por WhatsApp.
         </p>
       </div>
 

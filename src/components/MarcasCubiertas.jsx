@@ -11,12 +11,11 @@ const MarcasCubiertas = () => {
   return (
     <>
       <Helmet>
-        <title>Marcas de Neumaticos | Appel Neumaticos Showroom</title>
+        <title>Marcas de Neumáticos | Appel Neumáticos Showroom</title>
         <meta
           name="description"
-          content="Marcas de Neumaticos en Encarnacion: Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR, Brinalli y mas."
+          content="Marcas de Neumáticos en Encarnación: Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR, Brinalli y más."
         />
-        <link rel="canonical" href="https://appelneumaticos.com/marcas-appel-neumaticos-showroom" />
       </Helmet>
 
       <RouteLanding
@@ -25,18 +24,18 @@ const MarcasCubiertas = () => {
         description="Trabajamos con Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR, Brinalli y otras. Consultanos por WhatsApp para confirmar stock."
         points={["Auto, moto y camioneta", "Stock por marca", "WhatsApp directo"]}
         metrics={[
-          { value: "Variedad", label: "para todo tipo de vehiculo" },
-          { value: "Marcas", label: "lideres y alternativas" },
-          { value: "WhatsApp", label: "consulta rapida" },
+          { value: "Variedad", label: "para todo tipo de vehículo" },
+          { value: "Marcas", label: "líderes y alternativas" },
+          { value: "WhatsApp", label: "consulta rápida" },
         ]}
         ctaPrimary={{
-          label: "Pedir mas informacion",
-          href: buildWhatsAppUrl(appelInquiryMessage("marcas de Neumaticos")),
+          label: "Pedir más información",
+          href: buildWhatsAppUrl(appelInquiryMessage("marcas de Neumáticos")),
           target: "_blank",
           rel: "noopener noreferrer",
         }}
         ctaSecondary={{
-          label: "Ver catalogo",
+          label: "Ver catálogo",
           href: "/#productos",
         }}
       />

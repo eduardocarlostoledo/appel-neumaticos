@@ -1,0 +1,160 @@
+.gr-section {
+  padding: clamp(2rem, 5vw, 3.5rem) 1.25rem;
+}
+
+.gr-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gr-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.gr-eyebrow {
+  color: #fde68a;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.gr-title {
+  margin: 0.5rem 0 0;
+  color: #fff;
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.gr-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem 1.1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  transition: border-color 160ms ease;
+}
+
+.gr-summary:hover {
+  border-color: rgba(250, 204, 21, 0.5);
+}
+
+.gr-summary > strong {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.gr-summary > span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.gr-summary small {
+  color: rgba(203, 213, 225, 0.8);
+  font-size: 0.82rem;
+}
+
+.gr-stars {
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  color: rgba(148, 163, 184, 0.4);
+}
+
+.gr-stars .is-on {
+  color: #facc15;
+}
+
+.gr-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.gr-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.1rem;
+  padding: 1.25rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.gr-card blockquote {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.gr-author {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.gr-author strong {
+  display: block;
+  color: #fff;
+  font-size: 0.92rem;
+}
+
+.gr-author small {
+  display: block;
+  color: rgba(148, 163, 184, 0.9);
+  font-size: 0.78rem;
+}
+
+.gr-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(250, 204, 21, 0.16);
+  color: #facc15;
+  font-weight: 800;
+}
+
+.gr-foot {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.gr-foot small {
+  color: rgba(148, 163, 184, 0.8);
+  font-size: 0.8rem;
+}
+
+.gr-link {
+  color: #facc15;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.gr-link:focus-visible,
+.gr-summary:focus-visible {
+  outline: 2px solid #facc15;
+  outline-offset: 3px;
+}

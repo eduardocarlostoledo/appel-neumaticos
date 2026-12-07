@@ -2,6 +2,9 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import "../src/styles/App.css";
+import { Helmet } from "react-helmet";
+import DefaultHead from "./seo/DefaultHead.jsx";
+import Canonical from "./seo/Canonical.jsx";
 
 // Páginas principales
 import Hero from "./components/Hero";
@@ -11,8 +14,8 @@ import Location from "./components/Location";
 import BrandsSection from "./components/BrandsSection";
 import VehiculosCards from "./components/Vehiculoscards";
 import AboutUs from "./components/AboutUs";
-import AccesoriosCard from "./components/AccesoriosCard.jsx";
 import FAQ from "./components/FAQ.jsx";
+import GoogleReviews from "./components/GoogleReviews.jsx";
 import HorarioLocal from "./components/HorarioLocal.jsx";
 
 // Secciones específicas
@@ -24,6 +27,9 @@ import Contact from "./components/Contact.jsx";
 import SeoSections from "./components/SeoSections";
 import ProductDetail from "./components/ProductDetail.jsx";
 import Balanceo from "./components/Balanceo.jsx";
+import Alineacion from "./components/Alineacion.jsx";
+import Gomeria from "./components/Gomeria.jsx";
+import WhatsAppFloat from "./components/WhatsAppFloat.jsx";
 import MarcasCubiertas from "./components/MarcasCubiertas.jsx";
 import Sucursales from "./components/Sucursales.jsx";
 import PrivacyPolicy from "./components/PrivacyPolicy.jsx";
@@ -44,6 +50,10 @@ import BridgestonePage from "./components/BridgestonePage.jsx";
 // Opcional: página 404
 const NotFound = () => (
   <div style={{ padding: "2rem", textAlign: "center" }}>
+    <Helmet>
+      <title>Página no encontrada | Appel Neumáticos</title>
+      <meta name="robots" content="noindex" />
+    </Helmet>
     <h1>404 - Página no encontrada</h1>
     <p>La URL ingresada no existe en nuestro sitio.</p>
   </div>
@@ -52,8 +62,15 @@ const NotFound = () => (
 // Home
 const HomePage = () => (
   <>
+    <Helmet>
+      <title>Cubiertas y Neumáticos en Encarnación, Paraguay | Appel Neumáticos</title>
+      <meta
+        name="description"
+        content="Cubiertas Michelin, Pirelli y Bridgestone para auto, moto y camioneta en Encarnación, a 300 m de la aduana con Posadas. Consultá precio y stock por WhatsApp."
+      />
+    </Helmet>
     <Hero />
-    <AccesoriosCard />
+    <GoogleReviews />
     
     <HorarioLocal />
     <HeroCTA />
@@ -71,6 +88,7 @@ const HomePage = () => (
 const App = () => {
   return (
     <>
+      <DefaultHead />
       <Navbar />
       <main>
         <Routes>
@@ -87,6 +105,8 @@ const App = () => {
 
           {/* Servicios */}
           <Route path="/servicios/balanceo" element={<Balanceo />} />
+          <Route path="/servicios/alineacion" element={<Alineacion />} />
+          <Route path="/gomeria-encarnacion" element={<Gomeria />} />
 
           {/* Marcas */}
           <Route
@@ -129,6 +149,8 @@ const App = () => {
       </main>
       <SeoSections />
       <Footer />
+      <WhatsAppFloat />
+      <Canonical />
     </>
   );
 };

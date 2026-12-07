@@ -14,7 +14,6 @@ const BridgestonePage = () => (
         name="keywords"
         content="neumáticos Bridgestone Encarnación, cubiertas Bridgestone Paraguay, Bridgestone Turanza, Bridgestone Dueler, Bridgestone camioneta Paraguay, distribuidor Bridgestone Encarnación"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/marcas/bridgestone" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -134,11 +133,11 @@ const BridgestonePage = () => (
               },
               {
                 modelo: "Bridgestone Dueler A/T (camionetas)",
-                desc: "All Terrain: para quienes alternan asfalto con tierra y ripio. Tacos pronunciados en hombros para tracción fuera del camino sin sacrificar confort en ruta.",
+                desc: "All Terrain: para quiénes alternan asfalto con tierra y ripio. Tacos pronunciados en hombros para tracción fuera del camino sin sacrificar confort en ruta.",
               },
               {
                 modelo: "Bridgestone Ecopia",
-                desc: "Línea eco-friendly con la menor resistencia al rodamiento del catálogo Bridgestone. Para quienes priorizan el ahorro de combustible y la huella ambiental.",
+                desc: "Línea eco-friendly con la menor resistencia al rodamiento del catálogo Bridgestone. Para quiénes priorizan el ahorro de combustible y la huella ambiental.",
               },
             ].map((l) => (
               <div key={l.modelo} className="marca-line">
@@ -179,7 +178,7 @@ const BridgestonePage = () => (
               {
                 perfil: "Usuario urbano con foco en eficiencia",
                 detalle:
-                  "La línea Ecopia de Bridgestone es ideal para quienes hacen muchos kilómetros en ciudad y quieren reducir el consumo de combustible.",
+                  "La línea Ecopia de Bridgestone es ideal para quiénes hacen muchos kilómetros en ciudad y quieren reducir el consumo de combustible.",
               },
             ].map((u) => (
               <div key={u.perfil} className="marca-use">
