@@ -255,21 +255,6 @@
   line-height: 1.2;
 }
 
-.rating {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0.25rem 0.5rem;
-  text-align: right;
-  font-size: 0.88rem;
-  color: #475569;
-}
-
-.score {
-  color: #0f172a;
-  font-weight: 800;
-}
-
 /* ===== Tags as #hashtags ===== */
 .tags {
   display: flex;

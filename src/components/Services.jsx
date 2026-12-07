@@ -123,14 +123,6 @@ const Services = () => {
                 <div className="product-info">
                   <div className="product-topline">
                     <h3 className="brand-product">{item.brand}</h3>
-                    <div
-                      className="rating"
-                      aria-label={`Calificacion ${item.rating} sobre 5`}
-                    >
-                      <span>★★★★★</span>
-                      <span className="score">{item.rating}/5</span>
-                      <span className="reviews">({item.reviews})</span>
-                    </div>
                   </div>
 
                   <h4 className="model-product">{item.model}</h4>

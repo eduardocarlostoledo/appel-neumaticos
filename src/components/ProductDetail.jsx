@@ -68,9 +68,9 @@ const ProductDetail = () => {
         description={product.detail}
         points={product.tags}
         metrics={[
-          { value: `${product.rating}/5`, label: "valoracion" },
-          { value: `${product.reviews}`, label: "consultas" },
-          { value: product.specifications?.uso || "Uso", label: "aplicacion" },
+          { value: product.specifications?.medida || product.model, label: "medida" },
+          { value: product.specifications?.uso || "Consultar", label: "uso" },
+          { value: product.brand, label: "marca" },
         ]}
         ctaPrimary={{
           label: "Pedir más información",
