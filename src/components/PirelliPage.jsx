@@ -14,7 +14,6 @@ const PirelliPage = () => (
         name="keywords"
         content="neumáticos Pirelli Encarnación, cubiertas Pirelli Paraguay, Pirelli P Zero, Pirelli Diablo Rosso, Pirelli Angel GT, Pirelli moto Paraguay, distribuidor Pirelli Encarnación"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/marcas/pirelli" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",

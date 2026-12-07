@@ -14,7 +14,6 @@ const BridgestonePage = () => (
         name="keywords"
         content="neumáticos Bridgestone Encarnación, cubiertas Bridgestone Paraguay, Bridgestone Turanza, Bridgestone Dueler, Bridgestone camioneta Paraguay, distribuidor Bridgestone Encarnación"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/marcas/bridgestone" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",

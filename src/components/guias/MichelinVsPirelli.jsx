@@ -15,10 +15,6 @@ const MichelinVsPirelli = () => (
         name="keywords"
         content="Michelin vs Pirelli, diferencias Michelin Pirelli, cuál neumático elegir, cubiertas Encarnación Paraguay, Appel Neumáticos, comparativa marcas neumáticos"
       />
-      <link
-        rel="canonical"
-        href="https://appelneumaticos.com/guias/michelin-vs-pirelli-diferencias"
-      />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",

@@ -14,7 +14,6 @@ const ArgentinosPage = () => (
         name="keywords"
         content="neumáticos para argentinos paraguay, cubiertas baratas encarnación, comprar neumáticos desde posadas, gomería encarnación paraguay argentina, cubiertas michelin pirelli encarnación, neumáticos misiones paraguay"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/neumaticos-para-argentinos" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",

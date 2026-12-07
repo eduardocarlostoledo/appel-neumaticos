@@ -12,7 +12,6 @@ function NeumaticosMichelin() {
       <Helmet>
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <link rel="canonical" href={canonicalUrl} />
 
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />

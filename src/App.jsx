@@ -2,6 +2,9 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import "../src/styles/App.css";
+import { Helmet } from "react-helmet";
+import DefaultHead from "./seo/DefaultHead.jsx";
+import Canonical from "./seo/Canonical.jsx";
 
 // Páginas principales
 import Hero from "./components/Hero";
@@ -44,6 +47,10 @@ import BridgestonePage from "./components/BridgestonePage.jsx";
 // Opcional: página 404
 const NotFound = () => (
   <div style={{ padding: "2rem", textAlign: "center" }}>
+    <Helmet>
+      <title>Página no encontrada | Appel Neumáticos</title>
+      <meta name="robots" content="noindex" />
+    </Helmet>
     <h1>404 - Página no encontrada</h1>
     <p>La URL ingresada no existe en nuestro sitio.</p>
   </div>
@@ -52,6 +59,13 @@ const NotFound = () => (
 // Home
 const HomePage = () => (
   <>
+    <Helmet>
+      <title>Cubiertas y Neumáticos en Encarnación, Paraguay | Appel Neumáticos</title>
+      <meta
+        name="description"
+        content="Cubiertas Michelin, Pirelli y Bridgestone para auto, moto y camioneta en Encarnación, a 300 m de la aduana con Posadas. Consultá precio y stock por WhatsApp."
+      />
+    </Helmet>
     <Hero />
     <AccesoriosCard />
     
@@ -71,6 +85,7 @@ const HomePage = () => (
 const App = () => {
   return (
     <>
+      <DefaultHead />
       <Navbar />
       <main>
         <Routes>
@@ -129,6 +144,7 @@ const App = () => {
       </main>
       <SeoSections />
       <Footer />
+      <Canonical />
     </>
   );
 };

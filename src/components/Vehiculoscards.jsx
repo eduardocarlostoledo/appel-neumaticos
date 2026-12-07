@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import "../styles/homepage.css";
 
@@ -31,14 +30,6 @@ const CarsSelection = () => {
 
   return (
     <section className="hp-section" id="Neumáticos">
-      <Helmet>
-        <title>Appel Neumáticos Showroom | Inicio</title>
-        <meta
-          name="description"
-          content="Neumáticos para motos, autos y camionetas en Encarnacion, Paraguay."
-        />
-        <link rel="canonical" href="https://www.appelneumaticos.com/" />
-      </Helmet>
 
       <motion.div
         className="hp-shell"

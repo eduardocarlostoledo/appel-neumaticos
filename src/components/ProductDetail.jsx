@@ -15,6 +15,11 @@ const ProductDetail = () => {
 
   if (!product) {
     return (
+      <>
+      <Helmet>
+        <title>Producto no encontrado | Appel Neumáticos</title>
+        <meta name="robots" content="noindex" />
+      </Helmet>
       <RouteLanding
         badge="Producto no encontrado"
         title="No encontramos la cubierta"
@@ -30,6 +35,7 @@ const ProductDetail = () => {
           href: "/#productos",
         }}
       />
+      </>
     );
   }
 

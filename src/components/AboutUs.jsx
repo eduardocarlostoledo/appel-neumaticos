@@ -1,17 +1,9 @@
 import { motion } from "framer-motion";
-import { Helmet } from "react-helmet";
 import "../styles/homepage.css";
 
 const AboutUs = () => {
   return (
     <section className="hp-section" id="acerca-de">
-      <Helmet>
-        <title>Sobre Nosotros | Appel  Neumaticos Showroom</title>
-        <meta
-          name="description"
-          content="Appel  Neumaticos Showroom en Encarnacion, Paraguay. Mas de 20.000 neumaticos vendidos, 15 anos de experiencia y cobertura nacional e internacional."
-        />
-      </Helmet>
 
       <motion.div
         className="hp-shell"

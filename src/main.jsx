@@ -1,13 +1,21 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
-import App from './App';
-import '../src/styles/index.css';
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import App from "./App";
+import "../src/styles/index.css";
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+const container = document.getElementById("root");
+const app = (
   <React.StrictMode>
     <BrowserRouter>
-    <App />
+      <App />
     </BrowserRouter>
   </React.StrictMode>
 );
+
+// Prerendered pages ship markup inside #root: hydrate it. Otherwise (dev, 404) render.
+if (container.firstElementChild) {
+  ReactDOM.hydrateRoot(container, app);
+} else {
+  ReactDOM.createRoot(container).render(app);
+}

@@ -14,7 +14,6 @@ const MichelinPage = () => (
         name="keywords"
         content="neumáticos Michelin Encarnación, cubiertas Michelin Paraguay, Michelin Pilot Sport, Michelin Primacy, Michelin moto Paraguay, distribuidor Michelin Encarnación"
       />
-      <link rel="canonical" href="https://appelneumaticos.com/marcas/michelin" />
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",

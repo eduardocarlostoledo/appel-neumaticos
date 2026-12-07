@@ -16,7 +16,6 @@ const MarcasCubiertas = () => {
           name="description"
           content="Marcas de Neumaticos en Encarnacion: Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR, Brinalli y mas."
         />
-        <link rel="canonical" href="https://appelneumaticos.com/marcas-appel-neumaticos-showroom" />
       </Helmet>
 
       <RouteLanding
