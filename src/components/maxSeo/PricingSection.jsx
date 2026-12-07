@@ -2,10 +2,10 @@ import { Link } from "react-router-dom";
 import { appelInquiryMessage, buildWhatsAppUrl } from "../../utils/whatsapp.js";
 
 export const PricingSection = () => (
-  <section className="seo-panel seo-panel-inner" itemScope itemType="https://schema.org/OfferCatalog">
+  <section className="seo-panel seo-panel-inner">
     <div className="seo-header">
       <span className="seo-kicker">Consulta y stock</span>
-      <h2 className="seo-title" itemProp="name">
+      <h2 className="seo-title">
         Escribí al WhatsApp y te enviamos información del amplio stock y variedad
       </h2>
       <p className="seo-copy">
@@ -15,15 +15,15 @@ export const PricingSection = () => (
     </div>
 
     <div className="seo-cta-grid">
-      <article className="seo-cta-card" itemScope itemType="https://schema.org/Offer">
+      <article className="seo-cta-card">
         <strong>Consulta de medidas</strong>
         <p>Auto, moto y camioneta. Ideal para quien viene desde Google o Maps.</p>
       </article>
-      <article className="seo-cta-card" itemScope itemType="https://schema.org/Offer">
+      <article className="seo-cta-card">
         <strong>Stock por marca</strong>
         <p>Pirelli, Michelin, Bridgestone, Dunlop, Firestone, Durable, XDR, Brinalli.</p>
       </article>
-      <article className="seo-cta-card" itemScope itemType="https://schema.org/Offer">
+      <article className="seo-cta-card">
         <strong>Link directo</strong>
         <p>La consulta termina en WhatsApp con mensaje desde appelneumaticos.com.</p>
       </article>

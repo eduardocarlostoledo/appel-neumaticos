@@ -1,11 +1,11 @@
 import { appelInquiryMessage, buildWhatsAppUrl } from "../../utils/whatsapp.js";
 
 export const LocalSeoSection = () => (
-  <section className="seo-panel seo-panel-inner" itemScope itemType="https://schema.org/AutoPartsStore">
+  <section className="seo-panel seo-panel-inner">
     <div className="seo-header">
       <span className="seo-kicker">Encarnación, Paraguay</span>
       <h2 className="seo-title">Cubiertas con stock y asesoramiento rápido</h2>
-      <p className="seo-copy" itemProp="description">
+      <p className="seo-copy">
         Escribí al WhatsApp y te pasamos opciones reales para auto, moto y camioneta.
         Estamos en la rotonda de la ruta internacional, a 300 m de la aduana.
       </p>
@@ -59,15 +59,5 @@ export const LocalSeoSection = () => (
       </div>
     </div>
 
-    <div hidden>
-      <div itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
-        <span itemProp="streetAddress">Rotonda Ruta Internacional - 300 m de la aduana internacional</span>
-        <span itemProp="addressLocality">Encarnación</span>
-        <span itemProp="addressRegion">Itapua</span>
-        <span itemProp="addressCountry">Paraguay</span>
-      </div>
-      <meta itemProp="openingHours" content="Mo-Sa 05:45-17:30" />
-      <link itemProp="url" href="https://www.appelneumaticos.com" />
-    </div>
   </section>
 );

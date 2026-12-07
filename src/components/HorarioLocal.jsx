@@ -6,24 +6,7 @@ const HorarioLocal = () => (
   <section
     className="hl-section"
     aria-label="Horarios de atención y ubicación de Appel Neumáticos"
-    itemScope
-    itemType="https://schema.org/LocalBusiness"
   >
-    <meta itemProp="name" content="Appel Neumáticos Showroom" />
-    <meta itemProp="telephone" content="+595975123030" />
-    <meta itemProp="url" content="https://appelneumaticos.com" />
-    <link itemProp="hasMap" href="https://www.google.com/maps/place/Appel+Neumaticos+Showroom/@-27.358095,-55.850583,17z" />
-    <div itemProp="address" itemScope itemType="https://schema.org/PostalAddress" hidden>
-      <span itemProp="streetAddress">Rotonda Ruta Internacional, 300m de la Aduana Internacional</span>
-      <span itemProp="addressLocality">Encarnación</span>
-      <span itemProp="addressRegion">Itapúa</span>
-      <span itemProp="postalCode">6000</span>
-      <span itemProp="addressCountry">PY</span>
-    </div>
-    <div itemProp="geo" itemScope itemType="https://schema.org/GeoCoordinates" hidden>
-      <meta itemProp="latitude" content="-27.358095" />
-      <meta itemProp="longitude" content="-55.850583" />
-    </div>
 
     <div className="hl-shell">
       <div className="hl-inner">
@@ -43,7 +26,7 @@ const HorarioLocal = () => (
             </div>
             <div className="hl-fact">
               <span className="hl-fact-label">Lunes a Sábado</span>
-              <span className="hl-fact-value" itemProp="openingHours" content="Mo-Sa 05:45-17:30">
+              <span className="hl-fact-value">
                 05:45 – 17:30 hs
               </span>
             </div>
