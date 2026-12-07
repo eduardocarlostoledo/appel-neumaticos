@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import Reveal from "./Reveal.jsx";
 import { Link } from "react-router-dom";
 import "../styles/homepage.css";
 
@@ -31,12 +31,8 @@ const CarsSelection = () => {
   return (
     <section className="hp-section" id="Neumáticos">
 
-      <motion.div
+      <Reveal
         className="hp-shell"
-        initial={{ opacity: 0, y: 18 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, ease: "easeOut" }}
-        viewport={{ once: true }}
       >
         <div className="hp-inner">
           <div className="hp-grid">
@@ -80,7 +76,7 @@ const CarsSelection = () => {
             ))}
           </div>
         </div>
-      </motion.div>
+      </Reveal>
     </section>
   );
 };
